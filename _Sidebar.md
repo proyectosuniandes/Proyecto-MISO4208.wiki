@@ -1,4 +1,4 @@
-# TesterXp
+# TesterXP
 
 * [Home](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki)
 
