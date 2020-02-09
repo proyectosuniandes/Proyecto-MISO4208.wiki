@@ -1,9 +1,11 @@
 ## Introducción
 
-
 ## Objetivos
 
 * Realizar pruebas exploratorias de las aplicaciones seleccionadas.
+  * Mantisbt
+  * Calendula
+  * Loop Habit Tracker
 * Recopilar información funcional y técnica de cada aplicaciones seleccionadas.
 * Definir estrategia inicial de pruebas.
 * Realizar diseño inicial de la herramienta de pruebas TesterXP.
