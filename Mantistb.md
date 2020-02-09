@@ -1,3 +1,7 @@
+|     Aplicación    	|  Tipo 	| Descripción 	| Repositorio 	|
+|:-----------------:	|:-----:	|-------------	|:-----------:	|
+|[Mantistb](https://www.mantisbt.org/)          	|  Web  	| Es un sistema de gestión de incidencias para proyectos que es gratuito y libre.        	|https://github.com/mantisbt/mantisbt           	|
+
 ## Requisitos de la Aplicación
 
 Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del ambiente constituyo su instalación mediante un docker, aunque mnatiene una instaciónn por medio de la descarga de un Zip, para su ejecucion tiene como dependencias :
