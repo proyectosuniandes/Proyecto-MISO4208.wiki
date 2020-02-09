@@ -1,5 +1,5 @@
 ## Introducción
-Como primer avance en el aprendizaje de pruebas automáticas, durante este sprint se ha realizado una serie de talleres que tienen como fin la aproximación del conocimiento que nos permita implementar la herramienta de pruebas: **TesterXP ** que es el objetivo principal del curso.
+Como primer avance en el aprendizaje de pruebas automáticas, durante este sprint se ha realizado una serie de talleres que tienen como fin la aproximación del conocimiento que nos permita implementar la herramienta de pruebas: TesterXP  que es el objetivo principal del curso.
 
 ## Objetivos
 
