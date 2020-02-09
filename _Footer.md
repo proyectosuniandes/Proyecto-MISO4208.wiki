@@ -1,1 +1,1 @@
-MISO4208-Pruebas Automáticas - Universidad de los Andes
+Pruebas Automáticas (MISO4208) - Universidad de los Andes
