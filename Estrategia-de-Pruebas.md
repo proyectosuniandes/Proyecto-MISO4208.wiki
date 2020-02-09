@@ -4,6 +4,7 @@ Como primer avance en el aprendizaje de pruebas automáticas, durante este sprin
 ## Objetivos
 
 * Realizar pruebas exploratorias de las aplicaciones seleccionadas.
+
   * Mantisbt
   * Calendula
   * Loop Habit Tracker
