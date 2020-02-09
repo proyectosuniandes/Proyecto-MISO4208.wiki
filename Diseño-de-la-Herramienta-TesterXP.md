@@ -1,4 +1,4 @@
-# 1. Diagrama de Contexto
+## 1. Diagrama de Contexto
 
-# 2. Diagrama de Componentes
+## 2. Diagrama de Componentes
 
