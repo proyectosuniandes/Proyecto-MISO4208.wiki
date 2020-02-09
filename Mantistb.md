@@ -1,6 +1,4 @@
- 
-
-# Requisitos de la Aplicación
+## Requisitos de la Aplicación
 
 Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del ambiente constituyo su instalación mediante un docker, aunque mnatiene una instaciónn por medio de la descarga de un Zip, para su ejecucion tiene como dependencias :
 
@@ -8,7 +6,7 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 * PHP 7.0 con los modulos PDO_MySQL, cURL, SimpleXML, mcrypt, GD, OpenSSL, DOM, SOAP, Zip, fileinfo
 * Mysql o PotgresSQL
 
-# Casos de Pruebas Exploratorias
+## Casos de Pruebas Exploratorias
 
 1. Iniciar sesión
 1. Cerrar sesión
@@ -16,6 +14,6 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 1. Crear Incidencia
 1. Resolver Incidencia
  
-[Evidencia Pruebas Exploratorias](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Pruebas-de-Exploraci%C3%B3n-Mantistb)
+## [Evidencia Pruebas Exploratorias](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Pruebas-de-Exploraci%C3%B3n-Mantistb)
 
   	
