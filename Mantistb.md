@@ -16,8 +16,6 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 1. Crear Incidencia
 1. Resolver Incidencia
  
-### [Evidencia Pruebas Exploratorias](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Pruebas-de-Exploraci%C3%B3n-Mantistb)
+[Evidencia Pruebas Exploratorias](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Pruebas-de-Exploraci%C3%B3n-Mantistb)
 
-## 1.2 Loop Habit Tracke    
-
-## 1.3 Calendula         	
+  	
