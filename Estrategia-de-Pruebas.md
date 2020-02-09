@@ -14,7 +14,9 @@ Como primer avance en el aprendizaje de pruebas automáticas, durante este sprin
 
 ## Niveles y tipos de prueba
 
-Los tipos de prueba que se realizan en este sprint son manuales (exploratorias) 
+* Los tipos de prueba que se realizan principalmente en este sprint son manuales (exploratorias)
+* Las pruebas automaticas planeadas involucran el usp de Cypress en pruebas End to End (E2E)
+
 
 ## Presupuesto
 
