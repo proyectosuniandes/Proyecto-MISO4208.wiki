@@ -40,7 +40,7 @@ Después de realizar una navegación por la misma
 * Exportar hábitos en archivos csv 
 * Organizar listado de hábitos
 
-## Casos de Prueba Exploratorios
+## Evidencia Pruebas Exploratorias
 
 * Crear hábito (nombre, recordatorio, frecuencia, color, pregunta y repetición)
 * Editar hábito (nombre, recordatorio, frecuencia, color, pregunta y repetición)
