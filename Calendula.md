@@ -25,3 +25,5 @@ También se puede instalar otros paquetes como emuladores para ejecutar la aplic
 * Pautas flexibles
 * Ajuste a la rutina personal
 * Multiples Pacientes
+
+[Evidencia Pruebas Exploratorias](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Pruebas-de-Exploraci%C3%B3n-Mantistb)
