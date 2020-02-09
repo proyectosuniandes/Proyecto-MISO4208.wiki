@@ -9,7 +9,7 @@
 
 ## 1.1 Mantisbt  
 
-### Requisitos de la Aplicacion
+### Requisitos de la Aplicación
 
 Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del ambiente constituyo su instalación mediante un docker, aunque mnatiene una instaciónn por medio de la descarga de un Zip, para su ejecucion tiene como dependencias :
 
@@ -24,11 +24,8 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 1. Cerrar sesión
 1. Crear Proyecto
 1. Crear Incidencia
-
-
-   
-
-
+1. Resolver Incidencia
+ 
 ### Evidencia Casos Pruebas Exploratorias
 
 ## 1.2 Loop Habit Tracke    
