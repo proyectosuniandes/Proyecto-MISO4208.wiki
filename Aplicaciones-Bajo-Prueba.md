@@ -2,13 +2,13 @@
 
 |     Aplicación    	|  Tipo 	| Descripción 	| Repositorio 	|
 |:-----------------:	|:-----:	|-------------	|:-----------:	|
-| Mantisbt          	|  Web  	|             	|             	|
-| Loop Habit Tracke 	| Móvil 	|             	|             	|
-| Calendula         	| Móvil 	|             	|             	|
+| Mantisbt          	|  Web  	|             	|https://github.com/mantisbt/mantisbt           	|
+| Loop Habit Tracke 	| Móvil 	|             	|https://github.com/iSoron/uhabits          	|
+| Calendula         	| Móvil 	|             	|https://github.com/citiususc/calendula          	|
 
 
-1.1 Mantisbt  
+## 1.1 Mantisbt  
 
-1.2 Loop Habit Tracke    
+## 1.2 Loop Habit Tracke    
 
-1.3 Calendula         	   	
+## 1.3 Calendula         	   	
