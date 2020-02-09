@@ -4,9 +4,9 @@
 ## Objetivos
 
 * Realizar pruebas exploratorias de las aplicaciones seleccionadas.
-* Recopilar información funcional y técnica de cada aplicación seleccionada.
+* Recopilar información funcional y técnica de cada aplicaciones seleccionadas.
 * Definir estrategia inicial de pruebas.
-* Realizar avance inicial diseño de la herramienta de pruebas TesterXP.
+* Realizar diseño inicial de la herramienta de pruebas TesterXP.
 
 ## Niveles y tipos de prueba
 
