@@ -13,11 +13,17 @@
 Se manejara una interfaz web, la cual permitirá configurar y ejecutar las pruebas de acuerdo al nivel y tipo de prueba que se requiera.
 
 ### TesterXP-Core 
+
+Componente que verificar que la configuración construida sea válida y construye el script de ejecución de pruebas para la herramienta especificada en la configuración.
+
 ### TesterXP-Reporter
 
 Este componente permitirá al usuario visualizar las pruebas en tiempo de ejecución, al igual que información histórica de las pruebas.
 
 ### TesterXP-Worker
+
+Componente que se encarga de ejecutar la prueba usando el framework de pruebas seleccionado en la configuración ingresada.
+
 ### TesterXP-DB
 
 Se almacenará toda la información correspondiente a las pruebas, de tal manera que pueda ser consultada para ser visualizada por el componente Reporter
