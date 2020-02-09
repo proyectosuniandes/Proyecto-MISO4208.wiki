@@ -9,8 +9,17 @@
 
 ## 1.1 Mantisbt  
 
+### Requisitos de la Aplicacion
 
-Pruebas Exploratorias
+Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del ambiente constituyo su instalación mediante un docker, aunque mnatiene una instaciónn por medio de la descarga de un Zip, para su ejecucion tiene como dependencias :
+
+* Apache 2 con mod_rewrite
+* PHP 7.0 con los modulos PDO_MySQL, cURL, SimpleXML, mcrypt, GD, OpenSSL, DOM, SOAP, Zip, fileinfo
+* Mysql o PotgresSQL
+
+
+Casos de Pruebas Exploratorias
+Evidencia Casos Pruebas Exploratorias
 
 ## 1.2 Loop Habit Tracke    
 
