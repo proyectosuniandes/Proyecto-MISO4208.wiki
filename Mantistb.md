@@ -1,6 +1,9 @@
-|     Aplicación    	|  Tipo 	| Descripción 	| Repositorio 	|
-|:-----------------:	|:-----:	|-------------	|:-----------:	|
-|[Mantistb](https://www.mantisbt.org/)          	|  Web  	| Es un sistema de gestión de incidencias para proyectos que es gratuito y libre.        	|https://github.com/mantisbt/mantisbt           	|
+|     Aplicación    	|  Tipo 	| Repositorio 	|
+|:-----------------:	|:-----:	|:-----------:	|
+|[Mantistb](https://www.mantisbt.org/)          	|  Web  	|https://github.com/mantisbt/mantisbt           	|
+
+## Descripción 	
+Es un sistema de gestión de incidencias para proyectos que es gratuito y libre.
 
 ## Requisitos de la Aplicación
 
