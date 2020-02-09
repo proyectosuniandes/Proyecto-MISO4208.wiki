@@ -1,4 +1,4 @@
-# Sprint 1
+# Sprint No.1
 
 * [Estrategia de Pruebas](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Estrategia-de-Pruebas)
 * [Aplicaciones Bajo Prueba](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Aplicaciones-Bajo-Prueba)
