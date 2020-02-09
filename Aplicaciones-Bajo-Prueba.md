@@ -1,6 +1,5 @@
 # 1. Descripción de la Aplicaciones
 
-
 |     Aplicación    	|  Tipo 	| Descripción 	| Repositorio 	|
 |:-----------------:	|:-----:	|-------------	|:-----------:	|
 |Mantisbt          	|  Web  	|             	|https://github.com/mantisbt/mantisbt           	|
