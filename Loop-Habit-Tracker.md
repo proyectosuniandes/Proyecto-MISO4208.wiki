@@ -18,7 +18,7 @@ Es una aplicación móvil que ayuda a crear y mantener buenos hábitos, permitie
   * android.permission.WRITE_EXTERNAL_STORAGE (?)
   * android.permission.RECEIVE_BOOT_COMPLETED
 
-## Funcionalidades
+## Casos de Pruebas Exploratorias
 
 Después de realizar una navegación por la misma
 
