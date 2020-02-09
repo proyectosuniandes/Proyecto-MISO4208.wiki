@@ -19,7 +19,9 @@ También se puede instalar otros paquetes como emuladores para ejecutar la aplic
 
 ## Casos de Pruebas Exploratorias
 
+* Adicionar Pacientes
 * Recordatorios de medicación
 * Botiquín
 * Pautas flexibles
 * Ajuste a la rutina personal
+* Multiples Pacientes
