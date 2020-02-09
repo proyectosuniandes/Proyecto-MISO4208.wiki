@@ -1,6 +1,6 @@
-|     Aplicación    	|  Tipo 	| Descripción 	| Repositorio 	|
-|:-----------------:	|:-----:	|-------------	|:-----------:	|
-|Loop Habit Tracker| Móvil 	|             	|https://github.com/iSoron/uhabits          	|
+|     Aplicación    	|  Tipo 	| Repositorio 	|
+|:-----------------:	|:-----:	|:-----------:	|
+|Loop Habit Tracker| Móvil 	|https://github.com/iSoron/uhabits          	|
 
 ## Descripción
 
