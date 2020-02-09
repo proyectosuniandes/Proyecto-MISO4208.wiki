@@ -9,5 +9,5 @@
   * [Mantistb](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Mantistb)
   * [Calendula](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Calendula)
   * [Loop Habit Tracke](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Loop-Habit-Tracke)
-* [Diseño de la Herramienta TesterXP](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Dise%C3%B1o-de-la-Herramienta-TesterXP)
+* [Diseño Herramienta TesterXP](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Dise%C3%B1o-de-la-Herramienta-TesterXP)
 
