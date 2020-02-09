@@ -1,11 +1,11 @@
 # 1. Descripción de la Aplicaciones
 
+
 |     Aplicación    	|  Tipo 	| Descripción 	| Repositorio 	|
 |:-----------------:	|:-----:	|-------------	|:-----------:	|
 |Mantisbt          	|  Web  	|             	|https://github.com/mantisbt/mantisbt           	|
 |Loop Habit Tracke 	| Móvil 	|             	|https://github.com/iSoron/uhabits          	|
 |Calendula         	| Móvil 	|             	|https://github.com/citiususc/calendula          	|
-
 
 ## 1.1 Mantisbt  
 
@@ -19,6 +19,14 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 
 
 ### Casos de Pruebas Exploratorias
+
+1. Iniciar sesión
+1. Cerrar sesión
+1. Crear Proyecto
+1. Crear Incidencia
+
+
+   
 
 
 ### Evidencia Casos Pruebas Exploratorias
