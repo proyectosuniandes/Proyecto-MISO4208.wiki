@@ -16,3 +16,5 @@ Se recomienda Android Studio como IDE para usar en un entorno de desarrollo. Una
 * Repositorio de soporte de Android
 
 También se puede instalar otros paquetes como emuladores para ejecutar la aplicación, si no se tiene o no se quiere usar un dispositivo real. La versión mínima de Android compatible es 4.1, Jelly Bean (API Level 16).
+
+## Casos de Pruebas Exploratorias
