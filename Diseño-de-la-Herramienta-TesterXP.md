@@ -17,7 +17,6 @@ Se manejara una interfaz web, la cual permitirá configurar y ejecutar las prueb
 
 Este componente permitirá al usuario visualizar las pruebas en tiempo de ejecución, al igual que información histórica de las pruebas.
 
-El usuario podrá va
 ### TesterXP-Worker
 ### TesterXP-DB
 
