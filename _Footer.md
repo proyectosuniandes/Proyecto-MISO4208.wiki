@@ -1,1 +1,1 @@
-**Pruebas Automáticas - Universidad de los Andes **
+Pruebas Automáticas - Universidad de los Andes
