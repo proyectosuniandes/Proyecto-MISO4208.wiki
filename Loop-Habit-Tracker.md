@@ -11,7 +11,7 @@ Es una aplicación móvil que ayuda a crear y mantener buenos hábitos, permitie
 * La aplicación se encuentra desarrollada en java para sistemas operativos Android 4.0.3 o superiores.
 * Es software libre, se puede modificar y distribuir bajo la licencia GNU General Public License
 * La aplicación cuenta con integración continua. 
-* La arquitectura de la aplicación sigue el patrón Model View Controller link
+* La arquitectura de la aplicación sigue el patrón Model View Controller
 * Permisos requeridos por la aplicación
   * android.permission.VIBRATE
   * android.permission.READ_EXTERNAL_STORAGE (?)
