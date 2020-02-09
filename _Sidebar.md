@@ -2,6 +2,8 @@
 
 * [Home](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki)
 
+***
+
 # Sprint 1
 
 * [Estrategia de Pruebas](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Estrategia-de-Pruebas)
@@ -10,4 +12,6 @@
   * [Calendula](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Calendula)
   * [Loop Habit Tracker](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Loop-Habit-Tracker)
 * [Diseño Herramienta TesterXP](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Dise%C3%B1o-de-la-Herramienta-TesterXP)
+
+***
 
