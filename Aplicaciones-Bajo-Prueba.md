@@ -18,8 +18,10 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 * Mysql o PotgresSQL
 
 
-Casos de Pruebas Exploratorias
-Evidencia Casos Pruebas Exploratorias
+### Casos de Pruebas Exploratorias
+
+
+### Evidencia Casos Pruebas Exploratorias
 
 ## 1.2 Loop Habit Tracke    
 
