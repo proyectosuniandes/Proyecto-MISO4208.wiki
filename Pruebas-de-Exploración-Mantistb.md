@@ -1,4 +1,4 @@
-| Prueba     	|   	PRU-001|
+| Prueba     	|   	PRU-001 -Iniciar sesión|
 |------------	|:-:	|
-| Resultados 	|  Logueo 	|
+| Resultados 	|  Se ingreso correctamente a la aplicación 	|
 | Evidencia  	|   	|
