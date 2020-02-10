@@ -49,3 +49,5 @@ Después de realizar una navegación por la misma
 * Visualizar frecuencia del hábito
 * Visualizar en que periodo de tiempo el hábito fue más fuerte
 * Generación de widgets con la información del estado del hábito
+
+[Evidencia Pruebas Exploratorias](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Pruebas-de-Exploraci%C3%B3n-Loop-Habit-Tracker)
