@@ -10,7 +10,7 @@ Como primer avance en el aprendizaje de pruebas automáticas, durante este sprin
   * Loop Habit Tracker
 * Recopilar información funcional y técnica de cada aplicaciones seleccionadas.
 * Definir estrategia inicial de pruebas.
-* Realizar diseño inicial dela arquitectura de la herramienta de pruebas TesterXP.
+* Realizar diseño inicial de la arquitectura de la herramienta de pruebas TesterXP.
 
 ## Niveles y tipos de prueba
 
