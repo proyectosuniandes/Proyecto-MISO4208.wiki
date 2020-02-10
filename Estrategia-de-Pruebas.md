@@ -5,9 +5,9 @@ Como primer avance en el aprendizaje de pruebas automáticas, durante este sprin
 
 * Realizar pruebas exploratorias de las aplicaciones seleccionadas.
 
-  * Mantisbt
-  * Calendula
-  * Loop Habit Tracker
+  * Mantisbt - Web
+  * Calendula - Móvil
+  * Loop Habit Tracker - Móvil
 * Recopilar información funcional y técnica de cada aplicaciones seleccionadas.
 * Definir estrategia inicial de pruebas.
 * Realizar diseño inicial de la arquitectura de la herramienta de pruebas TesterXP.
