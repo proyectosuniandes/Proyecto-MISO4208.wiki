@@ -25,11 +25,11 @@ Como primer avance en el aprendizaje de pruebas automáticas, durante este sprin
 * El software utilizado hasta ahora en OpenSource lo cual no genera costo. 
 * El sprint tendrá una duración de tres (3) semanas.
 
-Infraestructura
+### Infraestructura
 
 Se cuenta con cuatro computadores para la ejecución del proyecto, estos tienen las siguientes características:
 
-Computador No. 1:
+**Computador No. 1:**
 
 | Característica| Descripción                        |
 |-------------------|---------------------------|
