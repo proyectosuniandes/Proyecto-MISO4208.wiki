@@ -33,4 +33,6 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 
 ## Referencias
 
+1. [https://www.mantisbt.org/](https://www.mantisbt.org/)
+
   	
