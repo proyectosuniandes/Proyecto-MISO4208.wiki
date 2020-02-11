@@ -31,6 +31,6 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 1. Crear Incidencia
 1. Resolver Incidencia
 
-
+## Referencias
 
   	
