@@ -7,11 +7,21 @@ Es un sistema de gestión de incidencias para proyectos que es gratuito y libre.
 
 ## Requisitos de la Aplicación
 
-Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del ambiente constituyo su instalación mediante un docker, aunque mantiene una instalaciónn por medio de la descarga de un Zip. Para su ejecucion tiene como dependencias :
+Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del ambiente constituyo su instalación mediante un Docker, aunque mantiene una instalación por medio de la descarga de un Zip. Para su ejecución tiene como dependencias :
 
 * Apache 2 con mod_rewrite
 * PHP 7.0 con los modulos PDO_MySQL, cURL, SimpleXML, mcrypt, GD, OpenSSL, DOM, SOAP, Zip, fileinfo
 * Mysql o PotgresSQL
+
+## Instalación
+
+### Docker
+
+### Manual
+
+## Arquitectura
+
+## Casos de Éxito
 
 ## Casos de Pruebas Exploratorias
 
