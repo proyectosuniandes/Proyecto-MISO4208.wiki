@@ -18,6 +18,15 @@ Es una aplicación móvil que ayuda a crear y mantener buenos hábitos, permitie
   * android.permission.WRITE_EXTERNAL_STORAGE (?)
   * android.permission.RECEIVE_BOOT_COMPLETED
 
+## Características
+
+* Lenguaje de programación: JAVA
+* Funcionalidades: Puntaje por hábitos, horarios flexibles, recordatorios, widgets, control de datos personales, trabaja sin conexión a Internet.
+
+## Instalación
+
+Para instalar esta app se puede hacer a través de Google Play Store o F-Droid. Otra opción es a través del instalador APK, sin embargo, instalarlo de esta manera limitara las actualizaciones automáticas.
+
 ## Casos de Pruebas Exploratorias
 
 Después de realizar una navegación por la misma
