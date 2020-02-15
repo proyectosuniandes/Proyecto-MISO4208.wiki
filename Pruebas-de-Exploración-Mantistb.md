@@ -1,8 +1,8 @@
 | Prueba     	|   	PRU-001 - Iniciar sesión|
 |------------	|:-:	|
 | Resultados 	|  Se ingresó correctamente a la aplicación 	|
-| Evidencia  	|![Ingreso Mantis](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/login.png)
-![DashBoard Mantis](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/dashboard.png)|
+| Evidencia  	|![Ingreso Mantis](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/login.png) ![DashBoard Mantis](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/dashboard.png)|
+
 
 | Prueba     	|   	PRU-002 - Cerrar sesión|
 |------------	|:-:	|
