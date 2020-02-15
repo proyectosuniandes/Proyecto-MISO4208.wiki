@@ -22,6 +22,91 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 
 ### Manual
 
+Mantis requiere Apache",Php y un servidor de base de datos instalado en la máquina, se debe descargar desde su pagina: [https://sourceforge.net/projects/mantisbt/files/mantis-stable/2.23.0/mantisbt-2.23.0.zip/download](Link Mantis)
+
+**Instalar Apache Web Server**
+
+Ejecutar los siguientes comandos:
+
+`sudo apt install apache2 -y`
+
+`sudo systemctl status apache2`
+
+`sudo systemctl start apache2`
+
+`sudo systemctl enable apache2`
+
+**Instalar PHP**
+
+ Para instalar PHP y los modulos necesarios se ejecuta el siguiente comando:
+
+`sudo apt install wget php php-cli php-fpm php-mysql php-zip php-gd php-mbstring php-curl php-xml php-pear php-bcmath`
+
+Se revisa si quedo bien instalado PHP:
+
+`php -v`
+Dándonos una respuesta:
+
+`PHP 7.2.24-0ubuntu0.18.04.1 (cli) (built: Oct 28 2019 12:07:07) ( NTS )
+Copyright (c) 1997-2018 The PHP Group
+Zend Engine v3.2.0, Copyright (c) 1998-2018 Zend Technologies
+    with Zend OPcache v7.2.24-0ubuntu0.18.04.1, Copyright (c) 1999-2018, by Zend Technologies`
+
+Ahora cpnfiguramos el PHP:
+
+`sudo vim /etc/php/7.2/apache2/php.ini`
+
+Cambiamos la cpnfiguración:
+
+`upload_max_filesize = 50M`
+
+**Instalar and configurar Database server para Mantis**
+
+`sudo apt install mariadb-server mariadb-client`
+
+`sudo systemctl start mariadb`
+`sudo systemctl enable mariadb`
+`sudo systemctl status mariadb`
+
+`sudo mysql_secure_installation`
+
+`Set root password? [Y/n] Y
+New password:
+Re-enter new password:
+Remove anonymous users? [Y/n] Y
+Disallow root login remotely? [Y/n] Y
+Remove test database and access to it? [Y/n] Y
+Reload privilege tables now? [Y/n] `
+
+`sudo mysql -u root -p`
+
+`NOTE:- If you are not able to login into mysql without sudo and it is showing ERROR 1698 (28000): Access denied for user 'root'@'localhost
+For this ERROR run following commands
+
+sudo mysql -u root
+
+mysql> USE mysql;
+mysql> UPDATE user SET plugin='mysql_native_password' WHERE User='root';
+mysql> FLUSH PRIVILEGES;
+mysql> exit;
+
+sudo systemctl restart mariadb`
+
+
+`MariaDB [(none)]> CREATE DATABASE mantisdb;`
+
+`MariaDB [(none)]>CREATE USER 'mantis'@'localhost' IDENTIFIED BY 'mentispassword';`
+
+`MariaDB [(none)]>GRANT ALL PRIVILEGES ON mantisdb.* TO 'mantis'@'localhost' IDENTIFIED BY 'mentispassword' WITH GRANT OPTION;`
+
+`MariaDB [(none)]>FLUSH PRIVILEGES;`
+
+`MariaDB [(none)]>exit;`
+
+**Instalar Mantis BT**
+
+`wget https://excellmedia.dl.sourceforge.net/project/mantisbt/mantis-stable/2.22.1/mantisbt-2.22.1.zip`
+
 ## Arquitectura
 
 ## Casos de Éxito
