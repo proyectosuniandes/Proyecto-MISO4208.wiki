@@ -49,3 +49,23 @@ Se cuenta con cuatro computadores para la ejecución del proyecto, estos tienen 
 | **Memoria RAM**| 12 GB                     |
 | **Sistema Operativo** | Linux Ubuntu - Windows 10 |
 
+**Computador No. 3:**
+
+| Característica| Descripción                        |
+|-------------------|---------------------------|
+| **Marca**| Hewlett-Packard (HP)       |
+| **Procesador**| Intel Core i5       |
+| **Disco Duro**        | 1 TB                    |
+| **Memoria RAM**| 8 GB                     |
+| **Sistema Operativo** | Linux Ubuntu - Windows 10 |
+
+**Computador No. 4:**
+
+| Característica| Descripción                        |
+|-------------------|---------------------------|
+| **Marca**| ASUS       |
+| **Procesador**| Intel Core i5       |
+| **Disco Duro**        | 500 GB                    |
+| **Memoria RAM**| 16 GB                     |
+| **Sistema Operativo** | Linux Ubuntu - Windows 10 |
+
