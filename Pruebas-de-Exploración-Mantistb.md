@@ -24,4 +24,4 @@
 | Prueba     	|   	PRU-005 - Resolver Incidencia|
 |------------	|:-:	|
 | Resultados 	|  Se resuelve correctamente la incidencia 	|
-| Evidencia  	|   	||   	|
+| Evidencia  	|![Resolver Incidencia](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/cerrarincidencia.png)    	|
