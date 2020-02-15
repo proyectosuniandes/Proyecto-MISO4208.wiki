@@ -31,6 +31,8 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 1. Crear Incidencia
 1. Resolver Incidencia
 
+### Evidencias de Pruebas Exploratorias
+
 ## Referencias
 
 1. [https://www.mantisbt.org/](https://www.mantisbt.org/)
