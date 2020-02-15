@@ -46,7 +46,7 @@
 
 | Prueba     	|   	PRU-009 - Ver Opciones de Usuario|
 |------------	|:-:	|
-| Resultados 	|  Se visualiza correctamente el resumen de los proyectos 	|
+| Resultados 	|  Se visualiza correctamente las opciones del usuario 	|
 | Evidencia  	|![Opcion de Usuario No. 1](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/micuenta_1png.png) ![Opcion de Usuario No. 2](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/micuenta_2.png)  ![Opcion de Usuario No. 3](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/micuenta_3.png) ![Opcion de Usuario No. 4](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/micuenta_4.png) ![Opcion de Usuario No. 5](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/micuenta_5.png)  |
 
   
