@@ -9,7 +9,18 @@
 | Evidencia  	|   	||   	|
 
 
-| Prueba     	|   	PRU-003 - Crear Incidencia|
+| Prueba     	|   	PRU-003 - Crear Proyecto|
 |------------	|:-:	|
 | Resultados 	|  Se creo correctamente la incidencia 	|
+| Evidencia  	|   	||   	|
+
+| Prueba     	|   	PRU-004 - Crear Incidencia|
+|------------	|:-:	|
+| Resultados 	|  Se creo correctamente la incidencia 	|
+| Evidencia  	|   	||   	|
+
+
+| Prueba     	|   	PRU-005 - Resolver Incidencia|
+|------------	|:-:	|
+| Resultados 	|  Se resuelve correctamente la incidencia 	|
 | Evidencia  	|   	||   	|
