@@ -18,7 +18,7 @@
 | Prueba     	|   	PRU-004 - Crear Incidencia|
 |------------	|:-:	|
 | Resultados 	|  Se creo correctamente la incidencia 	|
-| Evidencia  	|   	||   	|
+| Evidencia  	|![Crear Incidencia](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/crearincidencia.png) ![DashBoard Incidencia](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/dashincidencia.png  )   	|
 
 
 | Prueba     	|   	PRU-005 - Resolver Incidencia|
