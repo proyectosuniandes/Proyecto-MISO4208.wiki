@@ -20,11 +20,16 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 
 ### Docker
 
+Se descargar el archivo : [Docker Compose Mantis](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/docker-compose.yml)
+
+Se abre una terminal asegurandonos que el archivo este en la misma carpeta en donde estemos parados y ejecutamos el comando
+
+`docker-compose up -d`
 
 
 ### Manual
 
-Mantis requiere Apache,Php y un servidor de base de datos instalado en la máquina, se debe descargar desde su pagina: [Download](https://sourceforge.net/projects/mantisbt/files/mantis-stable/2.23.0/mantisbt-2.23.0.zip/download)
+Mantis requiere Apache, Php y un servidor de base de datos instalado en la máquina, se debe descargar desde su pagina: [Descargar Mantistb](https://sourceforge.net/projects/mantisbt/files/mantis-stable/2.23.0/mantisbt-2.23.0.zip/download)
 
 ***
 **Instalar Apache Web Server**
