@@ -7,7 +7,7 @@
 | Prueba     	|   	PRU-002 - Cerrar sesión|
 |------------	|:-:	|
 | Resultados 	|  Se salió correctamente a la aplicación 	|
-| Evidencia  	|   	||   	|
+| Evidencia  	| ![Salir de Mantis](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/cerrarsesion.png) ![Salida Mantis](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/sesioncerrada.png)  	|
 
 
 | Prueba     	|   	PRU-003 - Crear Proyecto|
