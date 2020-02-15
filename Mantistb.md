@@ -187,7 +187,12 @@ Se habilita el puerto 80 a través del UFW firewall para Mantis BT.
 
 ## Arquitectura
 
-## Casos de Éxito
+Se presenta como un MVC (Modelo-vista-controlador) separando los datos, la lógica de negocios y las interfaces de usuario
+![MVC](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/MVC.png)
+
+Implementación del Diseño:
+
+![Arquitectura Mantis](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/arq_mantis.png)
 
 ## Casos de Pruebas Exploratorias
 
@@ -207,5 +212,6 @@ Se habilita el puerto 80 a través del UFW firewall para Mantis BT.
 ## Referencias
 
 1. [https://www.mantisbt.org/](https://www.mantisbt.org/)
+1. [https://blog.michelletorres.mx/mvc-y-su-importancia-en-la-web/](https://blog.michelletorres.mx/mvc-y-su-importancia-en-la-web/)
 
   	
