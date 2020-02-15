@@ -13,7 +13,7 @@
 | Prueba     	|   	PRU-003 - Crear Proyecto|
 |------------	|:-:	|
 | Resultados 	|  Se creo correctamente la incidencia 	|
-| Evidencia  	|   	||   	|
+| Evidencia  	|![DashBoard Mantis](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/dashboard.png)   	|
 
 | Prueba     	|   	PRU-004 - Crear Incidencia|
 |------------	|:-:	|
