@@ -20,9 +20,11 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 
 ### Docker
 
+
+
 ### Manual
 
-Mantis requiere Apache",Php y un servidor de base de datos instalado en la máquina, se debe descargar desde su pagina: [Download](https://sourceforge.net/projects/mantisbt/files/mantis-stable/2.23.0/mantisbt-2.23.0.zip/download)
+Mantis requiere Apache,Php y un servidor de base de datos instalado en la máquina, se debe descargar desde su pagina: [Download](https://sourceforge.net/projects/mantisbt/files/mantis-stable/2.23.0/mantisbt-2.23.0.zip/download)
 
 ***
 **Instalar Apache Web Server**
