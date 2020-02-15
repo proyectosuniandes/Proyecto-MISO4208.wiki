@@ -24,7 +24,9 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 
 Mantis requiere Apache",Php y un servidor de base de datos instalado en la máquina, se debe descargar desde su pagina: [Download](https://sourceforge.net/projects/mantisbt/files/mantis-stable/2.23.0/mantisbt-2.23.0.zip/download)
 
+***
 **Instalar Apache Web Server**
+***
 
 Ejecutar los siguientes comandos:
 
@@ -36,7 +38,9 @@ Ejecutar los siguientes comandos:
 
 `sudo systemctl enable apache2`
 
+***
 **Instalar PHP**
+***
 
  Para instalar PHP y los modulos necesarios se ejecuta el siguiente comando:
 
@@ -52,7 +56,7 @@ Copyright (c) 1997-2018 The PHP Group
 Zend Engine v3.2.0, Copyright (c) 1998-2018 Zend Technologies
     with Zend OPcache v7.2.24-0ubuntu0.18.04.1, Copyright (c) 1999-2018, by Zend Technologies`
 
-Ahora cpnfiguramos el PHP:
+Ahora configuramos el PHP:
 
 `sudo vim /etc/php/7.2/apache2/php.ini`
 
@@ -60,7 +64,9 @@ Cambiamos la configuración:
 
 `upload_max_filesize = 50M`
 
-**Instalar and configurar Database server para Mantis**
+***
+**Instalar y configurar el servidor de base de datos para Mantis**
+***
 
 Ejecutamos el siguiente comando para instalar MariaDB server
 
@@ -72,7 +78,7 @@ Ahora lanzamos MAriaDB y habilitamos el servicio al inicio del sistema operativo
 `sudo systemctl enable mariadb`
 `sudo systemctl status mariadb`
 
-Instalacion segura MariaDB con el comando:
+Instalación segura MariaDB con el comando:
 
 `sudo mysql_secure_installation`
 
@@ -89,25 +95,23 @@ Reload privilege tables now? [Y/n] `
 Ingresa a la consola de la base de datos:
 
 `sudo mysql -u root -p`
+
 Lanza los siguientes comandos:
 
-`NOTE:- If you are not able to login into mysql without sudo and it is showing ERROR 1698 (28000): Access denied for user 'root'@'localhost
-For this ERROR run following commands
+`sudo mysql -u root`
 
-sudo mysql -u root
+`mysql> USE mysql;`
+`mysql> UPDATE user SET plugin='mysql_native_password' WHERE User='root';`
+`mysql> FLUSH PRIVILEGES;`
+`mysql> exit;`
 
-mysql> USE mysql;
-mysql> UPDATE user SET plugin='mysql_native_password' WHERE User='root';
-mysql> FLUSH PRIVILEGES;
-mysql> exit;
-
-sudo systemctl restart mariadb`
+`sudo systemctl restart mariadb`
 
 Crea la base de datos para Mantis:
 
 `MariaDB [(none)]> CREATE DATABASE mantisdb;`
 
-Creamos user and password:
+Creamos user y password:
 
 `MariaDB [(none)]>CREATE USER 'mantis'@'localhost' IDENTIFIED BY 'mentispassword';`
 
@@ -119,7 +123,9 @@ Asignamos los privilegios al usuario:
 
 `MariaDB [(none)]>exit;`
 
+***
 **Instalar Mantis BT**
+***
 
 Después de descargar Mantis BT:
 
@@ -161,14 +167,15 @@ Se salva el archivo y se habilita el host virtual con los comandos:
 
 `sudo systemctl restart apache2`
 
+***
 **Configurar el Firewall**
+***
 
 Se habilita el puerto 80 a través del UFW firewall para Mantis BT. 
 
 `sudo ufw enable`
 `systemctl status ufw`
 `sudo ufw allow 80`
-
 
 
 ## Arquitectura
