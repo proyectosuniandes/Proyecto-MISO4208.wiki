@@ -1,5 +1,3 @@
-## Diagrama de Dominio
-
 ## Diagrama de Contexto
 
 
@@ -41,6 +39,11 @@ Se almacenará toda la información correspondiente a las pruebas, de tal manera
 ### Colas
 
 El uso de colas se plantea para el manejo de peticiones de tal manera que todas sean atendidas sin colapsar el sistema y que no exista perdida de peticiones.
+
+## Diagrama de Dominio
+
+
+![Diagrama de Dominio](https://user-images.githubusercontent.com/60331068/74587129-c1144b00-4fbc-11ea-82de-4185e7764fe0.png)
 
 
 
