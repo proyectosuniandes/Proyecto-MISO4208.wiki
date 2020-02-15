@@ -30,6 +30,11 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 1. Crear Proyecto
 1. Crear Incidencia
 1. Resolver Incidencia
+1. Crear Usuario
+1. Crear Tag
+1. Ver Resumen de Proyectos
+1. Ver Opciones de Usuario
+1. Cambiar Contraseña
 
 ### [Evidencias de Pruebas Exploratorias](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Pruebas-de-Exploraci%C3%B3n-Mantistb)
 
