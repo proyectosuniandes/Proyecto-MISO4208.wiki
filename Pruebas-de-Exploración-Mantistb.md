@@ -50,4 +50,7 @@
 | Evidencia  	|![Opcion de Usuario No. 1](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/micuenta_1png.png) ![Opcion de Usuario No. 2](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/micuenta_2.png)  ![Opcion de Usuario No. 3](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/micuenta_3.png) ![Opcion de Usuario No. 4](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/micuenta_4.png) ![Opcion de Usuario No. 5](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/micuenta_5.png)  |
 
   
-
+| Prueba     	|   	PRU-010 - Cambiar Contraseña|
+|------------	|:-:	|
+| Resultados 	| Ingresan los datos para cambio de contraseña  pero el correo no llego	|
+| Evidencia  	|![Ver resumen de proyectos](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/cambiarpass.png)  |  
