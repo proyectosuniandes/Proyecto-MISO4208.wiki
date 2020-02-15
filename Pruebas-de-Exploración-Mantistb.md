@@ -24,4 +24,30 @@
 | Prueba     	|   	PRU-005 - Resolver Incidencia|
 |------------	|:-:	|
 | Resultados 	|  Se resuelve correctamente la incidencia 	|
-| Evidencia  	|![Resolver Incidencia](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/cerrarincidencia.png)    	|
+| Evidencia  	|![Resolver Incidencia](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/cerrarincidencia.png) ![Incidencia Cerrada](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/incidenciacerrada.png)    	|
+
+
+| Prueba     	|   	PRU-006 - Crear Usuario|
+|------------	|:-:	|
+| Resultados 	|  Se crea correctamente el usuario 	|
+| Evidencia  	|![Crear Usuario](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/crearuser.png) ![Usuario Creado](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/dashuser.png) |  
+
+
+| Prueba     	|   	PRU-007 - Crear Tag|
+|------------	|:-:	|
+| Resultados 	|  Se crea correctamente el Tag 	|
+| Evidencia  	|![Crear Tag](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/creartag.png) ![Tag Creado](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/dashtag.png) |  
+
+
+| Prueba     	|   	PRU-008 - Ver Resumen de Proyectos|
+|------------	|:-:	|
+| Resultados 	|  Se visualiza correctamente el resumen de los proyectos 	|
+| Evidencia  	|![Ver resumen de proyectos](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/resumenproyecto.png)  |  
+
+| Prueba     	|   	PRU-009 - Ver Opciones de Usuario|
+|------------	|:-:	|
+| Resultados 	|  Se visualiza correctamente el resumen de los proyectos 	|
+| Evidencia  	|![Opcion de Usuario No. 1](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/micuenta_1png.png) ![Opcion de Usuario No. 2](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/micuenta_2.png)  ![Opcion de Usuario No. 3](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/micuenta_3.png) ![Opcion de Usuario No. 4](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/micuenta_4.png) ![Opcion de Usuario No. 5](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/micuenta_5.png)  |
+
+  
+
