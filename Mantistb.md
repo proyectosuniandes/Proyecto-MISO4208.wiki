@@ -16,6 +16,18 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 * PHP 7.0 con los modulos PDO_MySQL, cURL, SimpleXML, mcrypt, GD, OpenSSL, DOM, SOAP, Zip, fileinfo
 * Mysql o PotgresSQL
 
+
+## Arquitectura
+
+Se presenta como un MVC (Modelo-vista-controlador) separando los datos, la lógica de negocios y las interfaces de usuario
+![MVC](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/MVC.png)
+
+Implementación del Diseño:
+
+
+![Arquitectura Mantis](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/arq_mantis.png)
+
+
 ## Instalación
 
 ### Docker
@@ -184,15 +196,6 @@ Se habilita el puerto 80 a través del UFW firewall para Mantis BT.
 `systemctl status ufw`
 `sudo ufw allow 80`
 
-
-## Arquitectura
-
-Se presenta como un MVC (Modelo-vista-controlador) separando los datos, la lógica de negocios y las interfaces de usuario
-![MVC](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/MVC.png)
-
-Implementación del Diseño:
-
-![Arquitectura Mantis](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/arq_mantis.png)
 
 ## Casos de Pruebas Exploratorias
 
