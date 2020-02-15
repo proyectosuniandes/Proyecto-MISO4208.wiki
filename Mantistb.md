@@ -22,7 +22,7 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 
 ### Manual
 
-Mantis requiere Apache",Php y un servidor de base de datos instalado en la máquina, se debe descargar desde su pagina: [https://sourceforge.net/projects/mantisbt/files/mantis-stable/2.23.0/mantisbt-2.23.0.zip/download](Link Mantis)
+Mantis requiere Apache",Php y un servidor de base de datos instalado en la máquina, se debe descargar desde su pagina: [Download](https://sourceforge.net/projects/mantisbt/files/mantis-stable/2.23.0/mantisbt-2.23.0.zip/download)
 
 **Instalar Apache Web Server**
 
@@ -105,7 +105,54 @@ sudo systemctl restart mariadb`
 
 **Instalar Mantis BT**
 
-`wget https://excellmedia.dl.sourceforge.net/project/mantisbt/mantis-stable/2.22.1/mantisbt-2.22.1.zip`
+Después de descargar Mantis BT:
+
+Se desempaqueta el archivo donde el software mantis:
+
+`unzip mantisbt-XXXX.zip
+sudo mv mantisbt-XXX /var/www/html/mantis/`
+
+
+Se le dan los permisos necesarios al folder mantis:
+
+`sudo chown -R www-data:www-data /var/www/html/mantis`
+
+Se abre el archivo de configuración :
+
+`sudo vim /etc/apache2/sites-available/mantis.conf`
+
+Se agregan las siguientes lineas en el mantis.conf
+
+`<VirtualHost *:80>
+    ServerAdmin webmaster@yourdomain.com
+    DocumentRoot "/var/www/html/mantis"
+    ServerName yourdomain.com
+    ServerAlias www.yourdomain.com
+    ErrorLog "/var/log/apache2/mantis-error_log"
+    CustomLog "/var/log/apache2/mantis-access_log" combined
+        <Directory "/var/www/html/mantis/">
+            DirectoryIndex index.php index.html
+            Options FollowSymLinks
+            AllowOverride All
+            Require all granted
+        </Directory>
+</VirtualHost>`
+
+Se salva el archivo y se habilita el host virtual con los comandos:
+
+`sudo a2ensite mantis.conf`
+
+`sudo systemctl restart apache2`
+
+**Configurar el Firewall**
+
+Se habilita el puerto 80 a través del UFW firewall para Mantis BT. 
+
+`sudo ufw enable`
+`systemctl status ufw`
+`sudo ufw allow 80`
+
+
 
 ## Arquitectura
 
