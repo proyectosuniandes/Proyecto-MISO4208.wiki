@@ -56,19 +56,27 @@ Ahora cpnfiguramos el PHP:
 
 `sudo vim /etc/php/7.2/apache2/php.ini`
 
-Cambiamos la cpnfiguración:
+Cambiamos la configuración:
 
 `upload_max_filesize = 50M`
 
 **Instalar and configurar Database server para Mantis**
 
+Ejecutamos el siguiente comando para instalar MariaDB server
+
 `sudo apt install mariadb-server mariadb-client`
+
+Ahora lanzamos MAriaDB y habilitamos el servicio al inicio del sistema operativo, ademas revisamor el estatus del servicio:
 
 `sudo systemctl start mariadb`
 `sudo systemctl enable mariadb`
 `sudo systemctl status mariadb`
 
+Instalacion segura MariaDB con el comando:
+
 `sudo mysql_secure_installation`
+
+Respondemos Y en todas las preguntas :
 
 `Set root password? [Y/n] Y
 New password:
@@ -78,7 +86,10 @@ Disallow root login remotely? [Y/n] Y
 Remove test database and access to it? [Y/n] Y
 Reload privilege tables now? [Y/n] `
 
+Ingresa a la consola de la base de datos:
+
 `sudo mysql -u root -p`
+Lanza los siguientes comandos:
 
 `NOTE:- If you are not able to login into mysql without sudo and it is showing ERROR 1698 (28000): Access denied for user 'root'@'localhost
 For this ERROR run following commands
@@ -92,10 +103,15 @@ mysql> exit;
 
 sudo systemctl restart mariadb`
 
+Crea la base de datos para Mantis:
 
 `MariaDB [(none)]> CREATE DATABASE mantisdb;`
 
+Creamos user and password:
+
 `MariaDB [(none)]>CREATE USER 'mantis'@'localhost' IDENTIFIED BY 'mentispassword';`
+
+Asignamos los privilegios al usuario:
 
 `MariaDB [(none)]>GRANT ALL PRIVILEGES ON mantisdb.* TO 'mantis'@'localhost' IDENTIFIED BY 'mentispassword' WITH GRANT OPTION;`
 
@@ -109,8 +125,9 @@ Después de descargar Mantis BT:
 
 Se desempaqueta el archivo donde el software mantis:
 
-`unzip mantisbt-XXXX.zip
-sudo mv mantisbt-XXX /var/www/html/mantis/`
+`unzip mantisbt-XXXX.zip`
+
+`sudo mv mantisbt-XXX /var/www/html/mantis/`
 
 
 Se le dan los permisos necesarios al folder mantis:
