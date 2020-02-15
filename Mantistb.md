@@ -31,7 +31,7 @@ Es una aplicación web desarrollada usando el lenguaje PHP, la preparación del 
 1. Crear Incidencia
 1. Resolver Incidencia
 
-### Evidencias de Pruebas Exploratorias
+### [Evidencias de Pruebas Exploratorias](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Pruebas-de-Exploraci%C3%B3n-Mantistb)
 
 ## Referencias
 
