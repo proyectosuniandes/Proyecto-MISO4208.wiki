@@ -20,7 +20,7 @@
 
 |   Dispositivo  | Tamaño |  Versión  |           Aplicación          |
 |:--------------:|:------:|:---------:|:-----------------------------:|
-| Nexus 5 Api 26 | 4.95'' | Android 8 |  Calendula Loop, Habit Tracker |
+| Nexus 5 Api 26 | 4.95'' | Android 8 |  Calendula, Loop Habit Tracker |
 
 **Matriz Navegadores**
 
@@ -32,7 +32,11 @@
 
 **Caso de Pruebas**
 
-
+| Aplicación         | Casos de Pruebas |
+|--------------------|------------------|
+| Mantistb           |                  |
+| Calendula          |                  |
+| Loop Habit Tracker |                  |
 
 
 ## Presupuesto
