@@ -1,3 +1,4 @@
+                                                                                                    Sprint 2
 ## Introducción
 
 En este sprint se espera la primera versión de la herramienta TesterXP, con la funcionalidad prueba
