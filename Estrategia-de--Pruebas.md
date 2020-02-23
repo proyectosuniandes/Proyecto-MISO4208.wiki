@@ -13,7 +13,7 @@
 |----------------|-------------|--------|-----------|--------------------|
 | E2E Headed     | Cypress     |    X   |           |                    |
 | E2E Headless   | Cypress     |    X   |           |                    |
-| Random         | ADB         |        |     X      |          X          |
+| Random         | ADB         |        |       X   |          X         |
 
 
 **Matriz Dispositivos Móviles**
@@ -32,11 +32,12 @@
 
 **Caso de Pruebas**
 
-| Aplicación         | Casos de Pruebas |
-|--------------------|------------------|
-| Mantistb           |                  |
-| Calendula          |                  |
-| Loop Habit Tracker |                  |
+|     MANTISTB     | E2E | 
+|:----------------:|-----|
+| Logueo           |  X  | 
+| Crear Proyecto   |  X  | 
+| Crear Incidencia |  X  |  
+| Crear Usuario    |  X  |  
 
 
 ## Presupuesto
