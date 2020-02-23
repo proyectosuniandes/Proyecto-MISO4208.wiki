@@ -7,7 +7,7 @@
 ## Niveles y tipos de prueba
 
 * Las pruebas automáticas planeadas involucran el uso de Cypress en pruebas End to End (E2E)
-* Se tiene para pruebas ramdom el uso de ADB
+* Se planea  para pruebas random el uso de ADB 
 
 | Tipo de Prueba | Herramienta | Mantis | Calendula | Look Habit Tracker |
 |----------------|-------------|--------|-----------|--------------------|
@@ -28,6 +28,13 @@
 |:-------------:|:-------------:|:----------:|
 | Firefox       |     72.0.2    | Mantistb   |
 | Google Chrome | 80.0.3987.116 | Mantistb   |
+
+
+**Caso de Pruebas **
+
+
+
+
 ## Presupuesto
 
 * El equipo de trabajo esta compuesto por cuatro (4) ingenieros con un presupuesto semanal de 9 horas cada uno.
