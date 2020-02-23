@@ -1,7 +1,7 @@
 ## Diagrama de Contexto
 
 
-![Diagrama de Contexto - TesterXP](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/ctx_testerxp.png)
+![Diagrama de Contexto - TesterXP](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/arquitectura/ctx_testerxp.png)
 
 La solución a desarrollar para la solicitud y ejecución de pruebas, será una aplicación web, la cual hará uso de una BD alojada en AWS en donde persistirá la información de los requerimientos. De igual manera, se tendrá un bucket de almacenamiento para los scripts de pruebas a ejecutar; este último, debe tener conexión con el web server en donde se encuentra alojado el sitio.
 
