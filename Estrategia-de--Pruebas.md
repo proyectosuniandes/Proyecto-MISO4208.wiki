@@ -30,7 +30,7 @@
 | Google Chrome | 80.0.3987.116 | Mantistb   |
 
 
-**Caso de Pruebas **
+**Caso de Pruebas**
 
 
 
