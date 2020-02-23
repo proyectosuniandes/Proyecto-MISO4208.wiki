@@ -7,6 +7,13 @@
 ## Niveles y tipos de prueba
 
 * Las pruebas automáticas planeadas involucran el uso de Cypress en pruebas End to End (E2E)
+* Se tiene para pruebas ramdom el uso de ADB
+
+| Tipo de Prueba | Herramienta | Mantis | Calendula | Look Habit Tracker |
+|----------------|-------------|--------|-----------|--------------------|
+| E2E Headed     | Cypress     |    X   |           |                    |
+| E2E Headless   | Cypress     |    X   |           |                    |
+| Random         | ADB         |        |     X      |          X          |
 
 
 ## Presupuesto
