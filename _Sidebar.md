@@ -17,7 +17,7 @@
 
 # Sprint 2
 
-* Estrategia de Pruebas
+* [Estrategia de Pruebas](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Estrategia-de--Pruebas)
 
 ***
 
