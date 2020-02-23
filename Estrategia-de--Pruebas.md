@@ -1,7 +1,14 @@
 ## Introducción
 
+En este sprint se espera la primera versión de la herramienta TesterXP, con la funcionalidad prueba
+E2E, así como la programación de la interfaz gráfica para la configuración de este tipo de pruebas.
 
 ## Objetivos
+
+* Adicionar las pruebas E2E para las aplicaciones bajo prueba
+* Implementar interfaz gráfica para la configuración de pruebas E2E
+* Implementar Worker para pruebas 
+* Integración de Worker E2E a la herramienta TesterXP
 
 
 ## Niveles y tipos de prueba
