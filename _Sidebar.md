@@ -1,4 +1,5 @@
 # TesterXP
+![TesterXP](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/logo.svg)
 
 * [Home](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki)
 
