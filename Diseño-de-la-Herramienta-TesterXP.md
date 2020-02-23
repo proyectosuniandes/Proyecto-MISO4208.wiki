@@ -10,7 +10,7 @@ El web server tendrá una conexión a la colas en AWS en donde se enviará el me
 ## Diagrama de Componentes
 
 
-![Diseño Arquitectura Inicial - TesterXP](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/diseno_init_app_testerxp.png)
+![Diseño Arquitectura Inicial - TesterXP](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/arquitectura/diseno_init_app_testerxp.png)
 
 El proceso inicia al momento de realizar la creación de una solicitud de pruebas de acuerdo a una estrategia de pruebas, esta solicitud es validada y procesada y luego se envía a la cola donde el worker obtendrá el siguiente mensaje de la cola. Este último, tomará la información de la solicitud y ejecutará el script de prueba.
 
