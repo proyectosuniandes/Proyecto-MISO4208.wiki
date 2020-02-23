@@ -1,4 +1,5 @@
 # Herramienta de Prueba : TesterXP
+![TesterXP](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/generales/logo.svg)
 
 Integrantes:
 
