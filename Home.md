@@ -1,6 +1,3 @@
-
-***
-
 # Herramienta de Pruebas : TesterXP
 
 ## Integrantes:
