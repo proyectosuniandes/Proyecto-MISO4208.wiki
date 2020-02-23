@@ -1,1 +1,61 @@
-dd
+## Introducción
+
+
+## Objetivos
+
+
+## Niveles y tipos de prueba
+
+* Las pruebas automáticas planeadas involucran el uso de Cypress en pruebas End to End (E2E)
+
+
+## Presupuesto
+
+* El equipo de trabajo esta compuesto por cuatro (4) ingenieros con un presupuesto semanal de 9 horas cada uno.
+* Cada integrante del grupo cuenta con una maquina con las herramientas necesarias.
+* El software utilizado hasta ahora en OpenSource lo cual no genera costo. 
+* El sprint tendrá una duración de tres (3) semanas.
+
+### Infraestructura
+
+Se cuenta con cuatro computadores para la ejecución del proyecto, estos tienen las siguientes características:
+
+**Computador No. 1:**
+
+| Característica| Descripción                        |
+|-------------------|---------------------------|
+| **Marca**| Hewlett-Packard (HP)       |
+| **Procesador**| Intel Core i5-5675R       |
+| **Disco Duro**        | 256 GB                    |
+| **Memoria RAM**| 16 GB                     |
+| **Sistema Operativo** | Linux Ubuntu - Windows 10 |
+
+**Computador No. 2:**
+
+| Característica| Descripción                        |
+|-------------------|---------------------------|
+| **Marca**| ASUS       |
+| **Procesador**| Intel Core i7-8550U 4.0 Ghz       |
+| **Disco Duro**        | 1 TB                    |
+| **Memoria RAM**| 12 GB                     |
+| **Sistema Operativo** | Linux Ubuntu - Windows 10 |
+
+**Computador No. 3:**
+
+| Característica| Descripción                        |
+|-------------------|---------------------------|
+| **Marca**| Hewlett-Packard (HP)       |
+| **Procesador**| Intel Core i5       |
+| **Disco Duro**        | 1 TB                    |
+| **Memoria RAM**| 8 GB                     |
+| **Sistema Operativo** | Linux Ubuntu - Windows 10 |
+
+**Computador No. 4:**
+
+| Característica| Descripción                        |
+|-------------------|---------------------------|
+| **Marca**| ASUS       |
+| **Procesador**| Intel Core i5       |
+| **Disco Duro**        | 500 GB                    |
+| **Memoria RAM**| 16 GB                     |
+| **Sistema Operativo** | Linux Ubuntu - Windows 10 |
