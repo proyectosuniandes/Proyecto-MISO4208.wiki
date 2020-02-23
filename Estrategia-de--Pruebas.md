@@ -58,7 +58,7 @@ E2E, así como la programación de la interfaz gráfica para la configuración d
 * El software utilizado hasta ahora en OpenSource lo cual no genera costo. 
 * El sprint tendrá una duración de tres (3) semanas.
 
-### Infraestructura
+## Infraestructura
 
 Se cuenta con cuatro computadores para la ejecución del proyecto, estos tienen las siguientes características:
 
