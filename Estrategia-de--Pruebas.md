@@ -18,6 +18,10 @@
 
 ### Matriz Dispositivos Móviles
 
+|   Dispositivo  | Tamaño |  Versión  |           Aplicación          |
+|:--------------:|:------:|:---------:|:-----------------------------:|
+| Nexus 5 Api 26 | 4.95'' | Android 8 |  Calendula Loop, Habit Tracker |
+
 ### Matriz Navegadores
 
 ## Presupuesto
