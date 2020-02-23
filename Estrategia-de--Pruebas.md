@@ -16,14 +16,18 @@
 | Random         | ADB         |        |     X      |          X          |
 
 
-### Matriz Dispositivos Móviles
+**Matriz Dispositivos Móviles**
 
 |   Dispositivo  | Tamaño |  Versión  |           Aplicación          |
 |:--------------:|:------:|:---------:|:-----------------------------:|
 | Nexus 5 Api 26 | 4.95'' | Android 8 |  Calendula Loop, Habit Tracker |
 
-### Matriz Navegadores
+**Matriz Navegadores**
 
+|   Navegador   |    Versión    | Aplicación |
+|:-------------:|:-------------:|:----------:|
+| Firefox       |     72.0.2    | Mantistb   |
+| Google Chrome | 80.0.3987.116 | Mantistb   |
 ## Presupuesto
 
 * El equipo de trabajo esta compuesto por cuatro (4) ingenieros con un presupuesto semanal de 9 horas cada uno.
