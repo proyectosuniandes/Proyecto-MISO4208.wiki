@@ -1,6 +1,6 @@
 ## Introducción
 
-En este sprint se espera la primera versión de la herramienta TesterXP, con la funcionalidad prueba
+Para el Sprint 2 se espera la primera versión de la herramienta TesterXP, con la funcionalidad prueba
 E2E, así como la programación de la interfaz gráfica para la configuración de este tipo de pruebas.
 
 ## Objetivos
