@@ -6,8 +6,12 @@ E2E, así como la programación de la interfaz gráfica para la configuración d
 ## Objetivos
 
 * Adicionar las pruebas E2E para las aplicaciones bajo prueba
+
+    * Mantisbt - Web
+    * Calendula - Móvil
+    * Loop Habit Tracker - Móvil
 * Implementar interfaz gráfica para la configuración de pruebas E2E
-* Implementar Worker para pruebas 
+* Implementar Worker para pruebas E2E
 * Integración de Worker E2E a la herramienta TesterXP
 
 
