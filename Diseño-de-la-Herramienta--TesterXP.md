@@ -4,17 +4,25 @@ El proceso inicia al momento de realizar la creación de una solicitud de prueba
 
 ## Descripción de Componentes
 
-### TesterXP-Front
+### TesterXP-Front React
 
 Se manejara una interfaz web, la cual permitirá configurar y ejecutar las pruebas de acuerdo al nivel y tipo de prueba que se requiera.
 
-### TesterXP-Core 
+### TesterXP-API
 
 Componente que verificar que la configuración construida sea válida y construye el script de ejecución de pruebas para la herramienta especificada en la configuración.
 
 ### TesterXP-Reporter
 
 Este componente permitirá al usuario visualizar las pruebas en tiempo de ejecución, al igual que información histórica de las pruebas.
+
+### Dispatcher
+
+Permitirá recibir las peticiones y distribuirla a la cola correspondiente de acuerdo a la configuración de la prueba
+
+### Colas
+
+El uso de colas se plantea para el manejo de peticiones de tal manera que todas sean atendidas sin colapsar el sistema y que no exista pérdida de peticiones, para cada tipo de prueba.
 
 ### TesterXP-Worker
 
@@ -24,10 +32,9 @@ Componente que se encarga de ejecutar la prueba que llega a la cola usando el fr
 
 Se almacenará toda la información correspondiente a las pruebas, de tal manera que pueda ser consultada para ser visualizada por el componente Reporter.
 
-### Colas
+### Almacenamiento de Archivos
 
-El uso de colas se plantea para el manejo de peticiones de tal manera que todas sean atendidas sin colapsar el sistema y que no exista perdida de peticiones.
-
+Se almacenarán los scripts de pruebas así como resultados para el componente Reporter.
 
 ## Modelo de Datos
 
