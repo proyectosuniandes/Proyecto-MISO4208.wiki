@@ -51,3 +51,9 @@ En este modelo podemos ver las siguientes entidades:
 
 ## Diagrama de Despliegue
 
+![Despliegue Sprint 2](https://user-images.githubusercontent.com/60331068/75128581-ca737680-5692-11ea-8e09-62a48e352775.png)
+
+La solución a desarrollar para la solicitud y ejecución de pruebas, será una aplicación web, la cual hará uso de una BD alojada en AWS en donde persistirá la información de los requerimientos. De igual manera, se tendrá un bucket de almacenamiento para los scripts de pruebas a ejecutar; este último, debe tener conexión con el web server en donde se encuentra alojado el sitio.
+
+El web server tendrá una conexión a un dispatcher que distribuye las peticiones a la colas en AWS en donde se enviará el mensaje de la solicitud. Este mensaje podrá ser accedido por el worker que tiene la responsabilidad de atender las solicitudes de acuerdo al tipo de prueba. Atendido el mensaje, el worker realizará la preparación del ambiente para la posterior ejecución del script de prueba.
+
