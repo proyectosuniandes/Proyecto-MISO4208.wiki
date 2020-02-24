@@ -37,6 +37,17 @@ Se almacenará toda la información correspondiente a las pruebas, de tal manera
 Se almacenarán los scripts de pruebas así como resultados para el componente Reporter.
 
 ## Modelo de Datos
-![ERD Sprint 2](https://user-images.githubusercontent.com/60331068/75127645-45865e00-568e-11ea-9b52-9923ae3bf632.png)
+![ERD Sprint 2](https://user-images.githubusercontent.com/60331068/75128201-04dc1400-5691-11ea-92e9-c0ac0ca95966.png)
+
+En este modelo podemos ver las siguientes entidades:
+
+APP: Modela cada una de las aplicaciones que se van probar
+TIPO_APP: Si son web o Móvil.
+VERSION: Versión de cada App.
+HISTORICO_PRUEBA: Representa los resultados de la ejecución de un set de pruebas.
+PRUEBA: Modela el deck o conjunto de pruebas asociado a una aplicación.
+TIPO_PRUEBA: Tipo de Prueba.
+SCRIPT: Script de la prueba a ejecutar.
 
 ## Diagrama de Despliegue
+
