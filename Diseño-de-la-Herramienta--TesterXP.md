@@ -37,5 +37,6 @@ Se almacenará toda la información correspondiente a las pruebas, de tal manera
 Se almacenarán los scripts de pruebas así como resultados para el componente Reporter.
 
 ## Modelo de Datos
+![ERD Sprint 2](https://user-images.githubusercontent.com/60331068/75127645-45865e00-568e-11ea-9b52-9923ae3bf632.png)
 
 ## Diagrama de Despliegue
