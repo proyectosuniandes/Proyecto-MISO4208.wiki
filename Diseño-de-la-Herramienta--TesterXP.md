@@ -41,13 +41,13 @@ Se almacenarán los scripts de pruebas así como resultados para el componente R
 
 En este modelo podemos ver las siguientes entidades:
 
-APP: Modela cada una de las aplicaciones que se van probar
-TIPO_APP: Si son web o Móvil.
-VERSION: Versión de cada App.
-HISTORICO_PRUEBA: Representa los resultados de la ejecución de un set de pruebas.
-PRUEBA: Modela el deck o conjunto de pruebas asociado a una aplicación.
-TIPO_PRUEBA: Tipo de Prueba.
-SCRIPT: Script de la prueba a ejecutar.
+* APP: Modela cada una de las aplicaciones que se van probar
+* TIPO_APP: Si son web o Móvil.
+* VERSION: Versión de cada App.
+* HISTORICO_PRUEBA: Representa los resultados de la ejecución de un set de pruebas.
+* PRUEBA: Modela el deck o conjunto de pruebas asociado a una aplicación.
+* TIPO_PRUEBA: Tipo de Prueba.
+* SCRIPT: Script de la prueba a ejecutar.
 
 ## Diagrama de Despliegue
 
