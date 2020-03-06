@@ -5,14 +5,14 @@ E2E, así como la programación de la interfaz gráfica para la configuración d
 
 ## Objetivos
 
-* Adicionar las pruebas E2E para las aplicaciones bajo prueba
+* Adicionar las pruebas E2E y RANDOM para las aplicaciones bajo prueba
 
     * Mantisbt - Web
     * Calendula - Móvil
     * Loop Habit Tracker - Móvil
-* Implementar interfaz gráfica para el lanzamiento de pruebas E2E
-* Implementar Worker para pruebas E2E
-* Integración de Worker E2E a la herramienta TesterXP
+* Implementar interfaz gráfica para el lanzamiento de pruebas E2E y RANDOM
+* Implementar Worker para pruebas E2E y RANDOM
+* Integración de Worker E2E y RANDOM a la herramienta TesterXP
 
 
 ## Niveles y tipos de prueba
