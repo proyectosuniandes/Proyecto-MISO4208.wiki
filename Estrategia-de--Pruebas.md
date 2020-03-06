@@ -18,7 +18,7 @@ E2E, así como la programación de la interfaz gráfica para la configuración d
 ## Niveles y tipos de prueba
 
 * Las pruebas automáticas planeadas involucran el uso de Cypress en pruebas End to End (E2E)
-* Se planea  para pruebas random el uso de ADB 
+* Se planea  para pruebas random el uso de ADB para móviles y Rippers ad-hoc - Cypress para web
 
 | Tipo de Prueba | Herramienta | Mantis | Calendula | Look Habit Tracker |
 |----------------|-------------|--------|-----------|--------------------|
