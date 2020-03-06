@@ -48,6 +48,7 @@ En este modelo podemos ver las siguientes entidades:
 * PRUEBA: Modela el deck o conjunto de pruebas asociado a una aplicación.
 * TIPO_PRUEBA: Tipo de Prueba.
 * SCRIPT: Script de la prueba a ejecutar.
+* RESULTADO: Resultados de la prueba ejecutadas.
 
 ## Diagrama de Despliegue
 
