@@ -24,6 +24,7 @@ E2E, así como la programación de la interfaz gráfica para la configuración d
 |----------------|-------------|--------|-----------|--------------------|
 | E2E Headed     | Cypress     |    X   |           |                    |
 | E2E Headless   | Cypress     |    X   |           |                    |
+| Random         | Rippers ad-hoc/Cypress         |   X     |          |                   |
 | Random         | ADB         |        |       X   |          X         |
 
 
