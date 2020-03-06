@@ -37,7 +37,7 @@ Se almacenará toda la información correspondiente a las pruebas, de tal manera
 Se almacenarán los scripts de pruebas así como resultados para el componente Reporter.
 
 ## Modelo de Datos
-![ERD Sprint 2](https://user-images.githubusercontent.com/60331068/75841604-27aaae80-5d9c-11ea-8fb2-a5548498a376.png)
+![ERD Sprint 2](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint2/arquitectura/testerXPdb.png)
 
 En este modelo podemos ver las siguientes entidades:
 
