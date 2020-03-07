@@ -22,7 +22,7 @@ E2E, así como la programación de la interfaz gráfica para la configuración d
 
 | Tipo de Prueba | Herramienta | Mantis | Calendula | Look Habit Tracker |
 |----------------|-------------|--------|-----------|--------------------|
-| E2E Headed     | Cypress     |    X   |           |                    |
+| E2E Headfull     | Cypress     |    X   |           |                    |
 | E2E Headless   | Cypress     |    X   |           |                    |
 | Random         | Rippers ad-hoc - Cypress         |   X     |          |                   |
 | Random         | ADB         |        |       X   |          X         |
