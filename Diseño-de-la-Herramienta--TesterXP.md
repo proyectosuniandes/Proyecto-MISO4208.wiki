@@ -58,3 +58,32 @@ La solución a desarrollar para la solicitud y ejecución de pruebas, será una 
 
 El web server tendrá una conexión a un dispatcher que distribuye las peticiones a la colas en AWS en donde se enviará el mensaje de la solicitud. Este mensaje podrá ser accedido por el worker que tiene la responsabilidad de atender las solicitudes de acuerdo al tipo de prueba. Atendido el mensaje, el worker realizará la preparación del ambiente para la posterior ejecución del script de prueba.
 
+## Mensaje JSON Colas
+
+{
+	"Estrategia_ID": 1,
+	"Prueba": {
+		"Prueba_ID": 1,
+		"Nombre": "ABIERTO"
+	},
+	"Aplicacion": {
+		"Aplicacion_ID": 1,
+		"Nombre": "CYPRESS",
+		"Ruta_Aplicacion": "XXXXX",
+	},
+	"TipoPruebas": [
+		{
+			"ID": 1,
+			"Nombre": "E2E",
+			"Parametros": null,
+			"Script": null,
+			"Descripcion": null,
+			"Estado": null,
+			"MQTipoPrueba": {
+				"ID": 1,
+				"RouteKey": null,
+				"QueueName": null
+			}
+		}
+	]
+}
