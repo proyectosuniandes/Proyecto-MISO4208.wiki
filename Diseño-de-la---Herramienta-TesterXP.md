@@ -1,4 +1,4 @@
-## Modelo de Componentes
+### ## ## Modelo de Componentes
 
 ## Descripción de Componentes
 
@@ -11,6 +11,7 @@
 ### TesterXP-Reporter
 
 ### Dispatcher
+![Distpacher](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint3/distpacher.jpg)
 
 ### Colas
 
