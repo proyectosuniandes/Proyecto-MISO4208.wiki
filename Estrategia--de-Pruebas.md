@@ -1,7 +1,6 @@
 ## Introducción
 
-Para el Sprint 3 se espera la segunda versión de la herramienta TesterXP, con la funcionalidad de tipos de pruebas :
-E2E,Random y E2E así como la programación de la interfaz gráfica para la configuración de las mismas.
+Para el Sprint 3 se espera la segunda versión de la herramienta TesterXP, con la implementación de los workers para los tipos de pruebas : E2E, Random y E2E así como la programación de la interfaz gráfica para la configuración de las mismas.
 
 ## Objetivos
 
