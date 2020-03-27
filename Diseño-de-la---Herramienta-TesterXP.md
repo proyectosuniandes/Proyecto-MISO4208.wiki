@@ -1,4 +1,4 @@
-### ## ## Modelo de Componentes
+## Modelo de Componentes
 
 ## Descripción de Componentes
 
