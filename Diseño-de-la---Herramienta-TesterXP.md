@@ -27,6 +27,7 @@
 
 ## Modelo de Datos
 
+![ERD Sprint 3](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint3/Modelo%20datos.png)
 
 En este modelo podemos ver las siguientes entidades:
 
