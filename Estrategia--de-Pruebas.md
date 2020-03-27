@@ -5,7 +5,7 @@ E2E,Random y E2E así como la programación de la interfaz gráfica para la conf
 
 ## Objetivos
 
-* Adicionar las pruebas E2E,RANDOM y BDT para las aplicaciones bajo prueba
+* Adicionar las pruebas E2E,RANDOM y BDT para las aplicaciones bajo prueba (AUT) :
 
     * Mantisbt - Web
     * Calendula - Móvil
@@ -14,7 +14,7 @@ E2E,Random y E2E así como la programación de la interfaz gráfica para la conf
 * Implementar interfaz gráfica para el lanzamiento de pruebas E2E, RANDOM y BDT
 * Implementar Worker para pruebas E2E, RANDOM y BDT
 * Integración de Worker E2E,RANDOM y BDT a la herramienta TesterXP
-* Reportar defectos de las AUT en el Mantis del grupo
+* Reportar defectos de las AUT en el Mantis del grupo (Aqui va la URL)
 
 
 ## Niveles y tipos de prueba
@@ -62,7 +62,8 @@ E2E,Random y E2E así como la programación de la interfaz gráfica para la conf
 ## Presupuesto
 
 * El equipo de trabajo esta compuesto por cuatro (4) ingenieros con un presupuesto semanal de 9 horas cada uno.
-* Cada integrante del grupo cuenta con una maquina con las herramientas necesarias.
+* El tiempo de horas máquina esta en 144 horas porsprint.
+* Cada integrante del grupo cuenta con una máquina con las herramientas necesarias.
 * El software utilizado hasta ahora en OpenSource lo cual no genera costo. 
 * El sprint tendrá una duración de tres (3) semanas.
 
