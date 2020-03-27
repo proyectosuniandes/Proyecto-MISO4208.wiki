@@ -61,7 +61,7 @@ Para el Sprint 3 se espera la segunda versión de la herramienta TesterXP, con l
 ## Presupuesto
 
 * El equipo de trabajo esta compuesto por cuatro (4) ingenieros con un presupuesto semanal de 9 horas cada uno.
-* El tiempo de horas máquina esta en 144 horas porsprint.
+* El tiempo de horas máquina esta en 144 horas por sprint.
 * Cada integrante del grupo cuenta con una máquina con las herramientas necesarias.
 * El software utilizado hasta ahora en OpenSource lo cual no genera costo. 
 * El sprint tendrá una duración de tres (3) semanas.
