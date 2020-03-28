@@ -2,7 +2,7 @@
 
 ## Pruebas RANDOM
 
-Para las aplicaciones móviles se realizaron pruebas de monkey testing haciendo uso de el SDK de android descargado gracias a Android Studio al igual que adb. Las pruebas se realizaron en un Nexus 5 Api 26,4.95'' 	y Android 8. Para iniciar la maquina virtual se corrió el siguiente comando en la ruta ~/Library/Android/sdk/tools:
+Se realizaron pruebas de monkey testing haciendo uso de el SDK de android descargado en Android Studio al igual que adb. Las pruebas se realizaron en un Nexus 5 Api 26,4.95'' 	y Android 8. Para iniciar la maquina virtual se corrió el siguiente comando en la ruta ~/Library/Android/sdk/tools:
 
 `./emulator -avd NOMBRE_VIRTUAL_DEVICE`
 
