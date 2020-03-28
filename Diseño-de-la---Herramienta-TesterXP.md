@@ -36,11 +36,7 @@ Componente que se encarga de ejecutar la prueba que llega a la cola usando el fr
 
 * ### TesterXP-DB
 
-### Almacenamiento de Archivos
-
-
-
-## Modelo de Datos
+### Modelo de Datos
 
 ![ERD Sprint 3](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint3/Modelo%20datos.png)
 
