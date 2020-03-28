@@ -1,3 +1,11 @@
+|     Aplicación    	|  Tipo 	| Repositorio 	|
+|:-----------------:	|:-----:	|:-----------:	|
+|Loop Habit Tracker| Móvil 	|https://github.com/iSoron/uhabits          	|
+
+## Descripción
+
+Es una aplicación móvil que ayuda a crear y mantener buenos hábitos, permitiendo alcanzar objetivos a largo plazo. Los gráficos y estadísticas detallados muestran cómo los hábitos mejoraron con el tiempo. Es completamente libre de publicidad y de código abierto.
+
 ## Pruebas E2E
 
 ## Pruebas RANDOM
