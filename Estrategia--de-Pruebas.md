@@ -13,7 +13,7 @@ Para el Sprint 3 se espera la segunda versión de la herramienta TesterXP, con l
 * Implementar interfaz gráfica para el lanzamiento de pruebas E2E, RANDOM y BDT
 * Implementar Worker para pruebas E2E, RANDOM y BDT
 * Integración de Worker E2E,RANDOM y BDT a la herramienta TesterXP
-* Reportar defectos de las AUT en el Mantis del grupo (Aqui va la URL)
+* Reportar defectos de las AUT en el Mantis del grupo (http://34.205.41.186/mantis/login_page.php)
 
 
 ## Niveles y tipos de prueba
