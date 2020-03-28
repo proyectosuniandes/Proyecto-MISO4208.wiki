@@ -11,7 +11,11 @@
 * ### TesterXP-Reporter
 
 * ### Dispatcher y Colas
+El Dispatcher permitirá recibir las peticiones y distribuirla a la cola correspondiente de acuerdo a la configuración de la prueba
+
 ![Dispatcher y Colas](https://user-images.githubusercontent.com/60331068/77825589-386aed80-70d8-11ea-8de7-da09a58e95d6.png)
+
+El uso de colas se plantea para el manejo de peticiones de tal manera que todas sean atendidas sin colapsar el sistema y que no exista pérdida de peticiones, para cada tipo de prueba.
 
 ### Mensaje
 ```json
