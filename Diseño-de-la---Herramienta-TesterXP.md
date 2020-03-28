@@ -47,8 +47,10 @@ En este modelo podemos ver las siguientes entidades:
 * prueba: Modela el deck o conjunto de pruebas asociado a una aplicación.
 * estrategia: Modela la estrategia de pruebas.
 * estrategia_prueba: Relaciona la estrategia con la prueba para ser ejecutada.
-* SCRIPT: Script de la prueba a ejecutar.
-* RESULTADO: Resultados de la prueba ejecutadas.
+* script: Scripts de la prueba a ejecutar.
+* parametro: Parámetros a ser tenidos en cuenta en cada prueba.
+* ejecucion: Ejecuciones que se realizan a partir de la estrategia y la prueba.
+* resultado: Resultados de las pruebas ejecutadas.
 
 ## Diagrama de Despliegue
 
