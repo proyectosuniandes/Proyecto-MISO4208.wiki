@@ -16,6 +16,8 @@ Se maneja una interfaz web construida en React, la cual permitirá configurar y 
 
 * ### TesterXP-Reporter
 
+![Reporter](https://raw.githubusercontent.com/proyectosuniandes/Proyecto-MISO4208/master/Imagenes/sprint3/Dise%C3%B1o%20Reporter.png)
+
 * ### Dispatcher y Colas
 El Dispatcher permitirá recibir las peticiones y distribuirla a la cola correspondiente de acuerdo a la configuración de la prueba
 
