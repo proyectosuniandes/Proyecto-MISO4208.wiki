@@ -11,7 +11,7 @@
 * ### TesterXP-Reporter
 
 * ### Dispatcher y Colas
-![Dispatcher y Colas](https://user-images.githubusercontent.com/60331068/77824631-225a2e80-70d2-11ea-9ec8-cae0c095df38.png)
+![Dispatcher y Colas](https://user-images.githubusercontent.com/60331068/77825589-386aed80-70d8-11ea-8de7-da09a58e95d6.png)
 
 ### Mensaje
 ```json
