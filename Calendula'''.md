@@ -1,4 +1,4 @@
-## Pruebas E2E
+
 
 |     Aplicación    	|  Tipo 	| Repositorio 	|
 |:-----------------:	|:-----:	|:-----------:	|
@@ -7,6 +7,8 @@
 ## Descripción
 
 Calendula es un asistente de Android para el manejo de medicamentos personales, dirigido a aquellos que tienen problemas para seguir su régimen de medicamentos, se olvidan de tomar sus medicamentos o tienen horarios complejos que son difíciles de recordar.
+
+## Pruebas E2E
 
 ## Pruebas RANDOM
 
