@@ -16,14 +16,14 @@
 ### Mensaje
 ```json
 {
-"id_estrategia":1,
-"id_ejecucion":4,
-"id_prueba":4,
-"id_app":3,
-"ruta_app":"https://miso-4208-grupo3.s3.us-east-2.amazonaws.com/app/loop-1.7.11.apk",
-"tipo_prueba":"BDT",
-"parametro":null,
-"ruta_script":null
+   "id_estrategia":1,
+   "id_ejecucion":4,
+   "id_prueba":4,
+   "id_app":3,
+   "ruta_app":"https://miso-4208-grupo3.s3.us-east-2.amazonaws.com/app/loop-1.7.11.apk",
+   "tipo_prueba":"BDT",
+   "parametro":null,
+   "ruta_script":null
 }
 ```
 * ### TesterXP-Worker
