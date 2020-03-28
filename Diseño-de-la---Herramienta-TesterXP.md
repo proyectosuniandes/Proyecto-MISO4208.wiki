@@ -14,7 +14,7 @@
 ![Dispatcher y Colas](https://user-images.githubusercontent.com/60331068/77824631-225a2e80-70d2-11ea-9ec8-cae0c095df38.png)
 
 ### Mensaje
-´´´json
+```json
 {
 "id_estrategia":1,
 "id_ejecucion":4,
@@ -25,7 +25,7 @@
 "parametro":null,
 "ruta_script":null
 }
-´´´
+```
 * ### TesterXP-Worker
 
 
