@@ -42,14 +42,14 @@ Componente que se encarga de ejecutar la prueba que llega a la cola usando el fr
 
 En este modelo podemos ver las siguientes entidades:
 
-APP: Modela cada una de las aplicaciones que se van probar
-TIPO_APP: Si son web o Móvil.
-VERSION: Versión de cada App.
-HISTORICO_PRUEBA: Representa los resultados de la ejecución de un set de pruebas.
-PRUEBA: Modela el deck o conjunto de pruebas asociado a una aplicación.
-TIPO_PRUEBA: Tipo de Prueba.
-SCRIPT: Script de la prueba a ejecutar.
-RESULTADO: Resultados de la prueba ejecutadas.
+* app: Modela cada una de las aplicaciones que se van probar
+* TIPO_APP: Si son web o Móvil.
+* version: Versión de cada App.
+* HISTORICO_PRUEBA: Representa los resultados de la ejecución de un set de pruebas.
+* prueba: Modela el deck o conjunto de pruebas asociado a una aplicación.
+* TIPO_PRUEBA: Tipo de Prueba.
+* SCRIPT: Script de la prueba a ejecutar.
+* RESULTADO: Resultados de la prueba ejecutadas.
 
 ## Diagrama de Despliegue
 
