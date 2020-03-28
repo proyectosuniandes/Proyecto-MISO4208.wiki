@@ -48,16 +48,6 @@ Para el Sprint 3 se espera la segunda versión de la herramienta TesterXP, con l
 | Google Chrome | 80.0.3987.116 | Mantistb   |
 
 
-**Caso de Pruebas**
-
-|     MANTISTB     | E2E | 
-|:----------------:|-----|
-| Logueo           |  X  | 
-| Crear Proyecto   |  X  | 
-| Crear Incidencia |  X  |  
-| Crear Usuario    |  X  |  
-
-
 ## Presupuesto
 
 * El equipo de trabajo esta compuesto por cuatro (4) ingenieros con un presupuesto semanal de 9 horas cada uno.
