@@ -2,8 +2,14 @@
 
 ## Descripción de Componentes
 
-* ### TesterXP-Front React
+* ### TesterXP-Front 
 
+Se maneja una interfaz web construida en React, la cual permitirá configurar y ejecutar las estrategias de pruebas junto con sus tipo de prueba. Se tiene en cuenta en la parte visual 
+ 
+    * Crud de Aplicaciones
+    * Crud de Versiones
+    * Crud de la Estrategia de Prueba
+    * Visualización de los resultados de la Estrategia de Prueba
 
 
 * ### TesterXP-API
