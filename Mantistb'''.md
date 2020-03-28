@@ -9,6 +9,16 @@ Es un sistema de gestión de incidencias para proyectos que es gratuito y libre.
 
 ## Pruebas E2E
 
+**Caso de Pruebas**
+
+|     MANTISTB     | E2E | 
+|:----------------:|-----|
+| Logueo           |  X  | 
+| Crear Proyecto   |  X  | 
+| Crear Incidencia |  X  |  
+| Crear Usuario    |  X  |  
+
+
 ## Pruebas RANDOM
 
 ## Pruebas BDT
