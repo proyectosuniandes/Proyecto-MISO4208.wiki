@@ -59,5 +59,5 @@ En este modelo podemos ver las siguientes entidades:
 * resultado: Resultados de las pruebas ejecutadas.
 
 ## Diagrama de Despliegue
-
+![Despliegue](https://user-images.githubusercontent.com/60331068/77828466-918f4d00-70e9-11ea-8400-956c461c7ad4.png)
 
