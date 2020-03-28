@@ -20,6 +20,7 @@ Para el Sprint 3 se espera la segunda versión de la herramienta TesterXP, con l
 
 * El nivel de pruebas a ejecutar son a nivel de sistema y aceptación.
 * Los tipos de pruebas planeadas: 
+
    * Pruebas End to End (E2E) 
    * Pruebas Random 
    * Pruebas BDT
