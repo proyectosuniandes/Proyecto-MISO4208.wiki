@@ -14,11 +14,11 @@ Se maneja una interfaz web construida en React, la cual permitirá configurar y 
 
 * ### TesterXP-API
 Se maneja una aplicación construida en node.js con express, que permitirá recibir las solicitudes desde el front y poblar las tablas necesarias para el funcionamiento de la aplicación. Se diseña
-´
-    * Inserción en base de datos de la información
-    * Envío de mensajes a la cola dispatcher
-    * Subida de archivos necesarios para la ejecución de las respectivas pruebas
-´
+```
+* Inserción en base de datos de la información
+* Envío de mensajes a la cola dispatcher
+* Subida de archivos necesarios para la ejecución de las respectivas pruebas
+```
 
 * ### TesterXP-Reporter
 El Reporter permite tomar las salidas de las diferentes aplicaciones de pruebas para generar un reporte que sea fácilmente entendible para el usuario.
