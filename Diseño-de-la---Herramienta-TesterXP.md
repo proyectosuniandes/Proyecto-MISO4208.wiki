@@ -9,7 +9,7 @@ Se maneja una interfaz web construida en React, la cual permitirá configurar y 
     * Crud de Aplicaciones
     * Crud de Versiones
     * Crud de la Estrategia de Prueba
-    * Visualización de los resultados de la Estrategia de Prueba
+    * Visualización de Ejecuciones de la Estrategia de Prueba
 
 
 * ### TesterXP-API
