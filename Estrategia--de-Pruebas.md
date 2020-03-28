@@ -30,7 +30,7 @@ Para el Sprint 3 se espera la segunda versión de la herramienta TesterXP, con l
 | E2E Headfull     | Cypress     |    X   |           |                    |
 | E2E Headless   | Cypress     |    X   |           |                    |
 | Random         | Rippers ad-hoc - Cypress         |   X     |          |                   |
-| Random         | ADB         |        |       X   |          X         |
+| Random         | ADB - Monkeys        |        |       X   |          X         |
 | BDT         |     Cucumber     |   X     |          |                   |
 | BDT         |   Calabash       |        |       X   |          X         |
 
