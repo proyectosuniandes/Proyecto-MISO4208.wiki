@@ -15,6 +15,7 @@ Se maneja una interfaz web construida en React, la cual permitirá configurar y 
 * ### TesterXP-API
 
 * ### TesterXP-Reporter
+El Reporter permite tomar las salidas de las diferentes aplicaciones de pruebas para generar un reporte que sea fácilmente entendible para el usuario.
 
 ![Reporter](https://raw.githubusercontent.com/proyectosuniandes/Proyecto-MISO4208/master/Imagenes/sprint3/Dise%C3%B1o%20Reporter.png)
 
