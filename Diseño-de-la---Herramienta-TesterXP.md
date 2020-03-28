@@ -2,25 +2,25 @@
 
 ## Descripción de Componentes
 
-### TesterXP-Front React
+* ### TesterXP-Front React
 
 
 
-### TesterXP-API
+* ### TesterXP-API
 
-### TesterXP-Reporter
+* ### TesterXP-Reporter
 
-### Dispatcher
+* ### Dispatcher
 ![Distpacher](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint3/distpacher.jpg)
 
-### Colas
+* ### Colas
 
 
-### TesterXP-Worker
+* ### TesterXP-Worker
 
 
 
-### TesterXP-DB
+* ### TesterXP-DB
 
 ### Almacenamiento de Archivos
 
