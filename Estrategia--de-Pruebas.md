@@ -31,8 +31,8 @@ Para el Sprint 3 se espera la segunda versión de la herramienta TesterXP, con l
 | E2E Headless   | Cypress     |    X   |           |                    |
 | Random         | Rippers ad-hoc - Cypress         |   X     |          |                   |
 | Random         | ADB         |        |       X   |          X         |
-| BDT         |          |   X     |          |                   |
-| BDT         |          |        |       X   |          X         |
+| BDT         |     Cucumber     |   X     |          |                   |
+| BDT         |   Calabash       |        |       X   |          X         |
 
 
 **Matriz Dispositivos Móviles**
