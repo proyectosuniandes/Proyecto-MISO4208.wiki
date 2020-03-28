@@ -31,8 +31,8 @@ El uso de colas se plantea para el manejo de peticiones de tal manera que todas 
 }
 ```
 * ### TesterXP-Worker
-
-
+Componente que se encarga de ejecutar la prueba que llega a la cola usando el framework de pruebas seleccionado en la configuración ingresada.
+![worker](https://user-images.githubusercontent.com/60331068/77825854-fa6ec900-70d9-11ea-9c4e-f935e76330fd.png)
 
 * ### TesterXP-DB
 
