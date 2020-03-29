@@ -8,8 +8,6 @@
 
 Calendula es un asistente de Android para el manejo de medicamentos personales, dirigido a aquellos que tienen problemas para seguir su régimen de medicamentos, se olvidan de tomar sus medicamentos o tienen horarios complejos que son difíciles de recordar.
 
-## Pruebas E2E
-
 ## Pruebas RANDOM
 
 Se realizaron pruebas de monkey testing haciendo uso de el SDK de android descargado en Android Studio al igual que adb. Las pruebas se realizaron en un Nexus 5 Api 26,4.95'' 	y Android 8. Para iniciar la maquina virtual se corrió el siguiente comando en la ruta ~/Library/Android/sdk/tools:
