@@ -36,4 +36,8 @@ Las pruebas sobre la aplicación Mantis se realiza sobre los cuatro casos de pru
 
 ## Pruebas RANDOM
 
+Se realizan pruebas random haciendo uso de Cypress, utilizando un random Click con 100 eventos sobre la aplicación, con la finalidad de encontrar excepciones o fallos en los diferentes estados:
+
+### Ejecución
+
 ## Pruebas BDT
