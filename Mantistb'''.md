@@ -18,7 +18,17 @@ Es un sistema de gestión de incidencias para proyectos que es gratuito y libre.
 | Crear Incidencia |  X  |  
 | Crear Usuario    |  X  |  
 
+Se realizaron pruebas E2E haciendo uso de Cypress. Las pruebas se realizaron mediante dos scripts uno con casos de pruebas positivos y otro con casos de prueba negativos:
 
+Desde el worker estos scripts son ejecutados con el comando:
+
+cypress run
+
+Las pruebas sobre la aplicación Mantis se realiza sobre los cuatro casos de prueba mencionados en la tabla, con la finalidad de encuentrar una inconsistencia:
+
+### Casos de prueba positivos
+
+![Pruebas E2E](https://user-images.githubusercontent.com/60331068/77864839-a571a680-71f0-11ea-9395-8227f7164df6.gif)
 
 ## Pruebas RANDOM
 
