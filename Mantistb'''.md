@@ -40,4 +40,6 @@ Se realizan pruebas random haciendo uso de Cypress, utilizando un random Click c
 
 ### Ejecución
 
+![Random Mantistb](images/scriptMantis.js.gif)
+
 ## Pruebas BDT
