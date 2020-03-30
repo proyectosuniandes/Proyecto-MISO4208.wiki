@@ -30,6 +30,10 @@ Las pruebas sobre la aplicación Mantis se realiza sobre los cuatro casos de pru
 
 ![Pruebas E2E](https://user-images.githubusercontent.com/60331068/77864839-a571a680-71f0-11ea-9395-8227f7164df6.gif)
 
+### Casos de prueba negativos
+
+![E2E Negative](https://user-images.githubusercontent.com/60331068/77865324-5416e680-71f3-11ea-92a0-e9d47c516075.gif)
+
 ## Pruebas RANDOM
 
 ## Pruebas BDT
