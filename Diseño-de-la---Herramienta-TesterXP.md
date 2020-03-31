@@ -2,10 +2,10 @@
 
 ## Descripción de Componentes
 
-* ### TesterXP-Front 
+* ### TesterXP-Front
 
-Se maneja una interfaz web construida en React, la cual permitirá configurar y ejecutar las estrategias de pruebas junto con sus tipo de prueba. Se tiene en cuenta en la parte visual 
- 
+Se maneja una interfaz web construida en React, la cual permitirá configurar y ejecutar las estrategias de pruebas junto con sus tipo de prueba. Se tiene en cuenta en la parte visual
+
     * Crud de Aplicaciones
     * Crud de Versiones
     * Crud de la Estrategia de Prueba
@@ -19,6 +19,7 @@ Se maneja una aplicación construida en node.js con express, que permitirá reci
 * Envío de mensajes a la cola dispatcher
 * Subida de archivos necesarios para la ejecución de las respectivas pruebas
 ```
+![API](images/apiSprint3.jpg)
 
 * ### TesterXP-Reporter
 El Reporter permite tomar las salidas de las diferentes aplicaciones de pruebas para generar un reporte que sea fácilmente entendible para el usuario.
@@ -53,7 +54,7 @@ Componente que se encarga de ejecutar la prueba que llega a la cola usando el fr
 
 ### Modelo de Datos
 
-![ERD Sprint 3](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint3/Modelo%20datos.png)
+![Modelo datos sprint 3](images/modeloDatosSprint3.jpg)
 
 En este modelo podemos ver las siguientes entidades:
 

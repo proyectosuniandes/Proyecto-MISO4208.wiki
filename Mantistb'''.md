@@ -2,8 +2,8 @@
 |:-----------------:	|:-----:	|:-----------:	|
 |[Mantistb](https://www.mantisbt.org/)          	|  Web  	|https://github.com/mantisbt/mantisbt           	|
 
-## Descripción 	
-Es un sistema de gestión de incidencias para proyectos que es gratuito y libre. 
+## Descripción
+Es un sistema de gestión de incidencias para proyectos que es gratuito y libre.
 
 ![Logo Mantis](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprint1/mantis/mantis_logo_262x90.png)
 
@@ -11,12 +11,12 @@ Es un sistema de gestión de incidencias para proyectos que es gratuito y libre.
 
 **Caso de Pruebas**
 
-|     MANTISTB     | E2E | 
+|     MANTISTB     | E2E |
 |:----------------:|-----|
-| Logueo           |  X  | 
-| Crear Proyecto   |  X  | 
-| Crear Incidencia |  X  |  
-| Crear Usuario    |  X  |  
+| Logueo           |  X  |
+| Crear Proyecto   |  X  |
+| Crear Incidencia |  X  |
+| Crear Usuario    |  X  |
 
 Se realizaron pruebas E2E haciendo uso de Cypress. Las pruebas se realizaron mediante dos scripts uno con casos de pruebas positivos y otro con casos de prueba negativos:
 
@@ -36,10 +36,12 @@ Las pruebas sobre la aplicación Mantis se realiza sobre los cuatro casos de pru
 
 ## Pruebas RANDOM
 
-Se realizan pruebas random haciendo uso de Cypress, utilizando un random Click con 100 eventos sobre la aplicación, con la finalidad de encontrar excepciones o fallos en los diferentes estados:
+Se realizan pruebas random haciendo uso de Cypress, utilizando un random Click con 10000 eventos sobre la aplicación, con la finalidad de encontrar las funcionalidades de la aplicaión:
+
+Luego, se lanzan diferentes eventos aleatorios sobre la aplicación para encontar posibles bugs que esta aplicación pueda tener
 
 ### Ejecución
 
-![Random Mantistb](images/scriptMantis.js.gif)
+![Random Mantistb](images/scriptMantisSprint3.gif)
 
 ## Pruebas BDT
