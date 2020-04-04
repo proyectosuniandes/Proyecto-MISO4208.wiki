@@ -45,7 +45,7 @@ Para el Sprint 3 se espera la segunda versión de la herramienta TesterXP, con l
 | Google Nexus 10         | 2560 x 1600 dpi 320 | 4.4.4     | Calendula, Loop Habit Tracker |
 | Samsung Galaxy Note 2   | 720 x 1280 dpi 320  | 4.4.4     | Calendula, Loop Habit Tracker |
 | Amazon Fire 7           | 1024 x 600 dpi 160  | 7.1.0     | Calendula, Loop Habit Tracker |
-| Samsung Galaxy S9       | 1440 x 2960 dpi 560 | 8.0       | Calendula, Loop Habit Tracker |
+| Samsung Galaxy S9       | 1440 x 2960 dpi 560 | 9.0       | Calendula, Loop Habit Tracker |
 | Huawei P30 Pro          | 1080 x 2340 dpi 360 | 9.0       | Calendula, Loop Habit Tracker |
 
 **Matriz Navegadores**
