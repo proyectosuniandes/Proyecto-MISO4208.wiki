@@ -14,7 +14,7 @@ Para el Sprint 3 se espera la segunda versión de la herramienta TesterXP, con l
 * Implementar Worker para pruebas E2E, RANDOM y BDT
 * Integración de Worker E2E,RANDOM y BDT a la herramienta TesterXP
 * Implementar el modo de pruebas VRT para cada tipo de pruebas
-* Reportar defectos de las AUT en el Mantis del grupo (http://34.205.41.186/mantis/login_page.php)(administrator - mantisbtprueba)
+* Reportar defectos de las AUT en el Mantis del grupo (http://34.205.41.186/mantis/login_page.php) ( Usuario: administrator - Clave: mantisbtprueba)
 
 
 ## Niveles y tipos de prueba
