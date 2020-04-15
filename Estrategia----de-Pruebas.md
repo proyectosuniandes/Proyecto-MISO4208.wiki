@@ -11,10 +11,10 @@ Para el Sprint 4 se espera la tercera versión de la herramienta TesterXP, con l
     * Loop Habit Tracker - Móvil
 
 * Implementar interfaz gráfica para el lanzamiento de pruebas E2E, RANDOM y BDT con el modo de prueba VRT
-* Implementar Worker para pruebas E2E, RANDOM y BDT
-* Integración de Worker E2E,RANDOM y BDT a la herramienta TesterXP
+* Implementar Worker para pruebas E2E, RANDOM, VRT y BDT
+* Integración de Worker E2E,RANDOM, VRT y BDT a la herramienta TesterXP
 * Implementar el modo de pruebas VRT para cada tipo de pruebas
-* Implementar reportes consolidados de las pruebas ejecutadas en los workers
+* Implementar reportes consolidados de las pruebas ejecutadas en los workers (Componente Reporter)
 * Implementar la generación automática de datos en las pruebas
 * Reportar defectos de las AUT en el Mantis del grupo (http://34.205.41.186/mantis/login_page.php) ( Usuario: administrator - Clave: mantisbtprueba)
 
