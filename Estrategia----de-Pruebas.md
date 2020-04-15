@@ -1,6 +1,6 @@
 ## Introducción
 
-Para el Sprint 3 se espera la segunda versión de la herramienta TesterXP, con la implementación de los workers para los tipos de pruebas : E2E, Random y BDT, así como la programación de la interfaz gráfica para la configuración de las mismas.
+Para el Sprint 4 se espera la tercera versión de la herramienta TesterXP, con la implementación de los workers para los tipos de pruebas : E2E, Random y BDT, así como la programación de la interfaz gráfica para la configuración de las mismas, ademas de la implmentacion del modo de prueba VRT para cada uno de los workers.
 
 ## Objetivos
 
@@ -15,6 +15,7 @@ Para el Sprint 3 se espera la segunda versión de la herramienta TesterXP, con l
 * Integración de Worker E2E,RANDOM y BDT a la herramienta TesterXP
 * Implementar el modo de pruebas VRT para cada tipo de pruebas
 * Implementar reportes consolidados de las pruebas ejecutadas en los workers
+* Implementar la generación automática de datos en las pruebas
 * Reportar defectos de las AUT en el Mantis del grupo (http://34.205.41.186/mantis/login_page.php) ( Usuario: administrator - Clave: mantisbtprueba)
 
 
