@@ -10,7 +10,7 @@ Para el Sprint 4 se espera la tercera versión de la herramienta TesterXP, con l
     * Calendula - Móvil
     * Loop Habit Tracker - Móvil
 
-* Implementar interfaz gráfica para el lanzamiento de pruebas E2E, RANDOM y BDT
+* Implementar interfaz gráfica para el lanzamiento de pruebas E2E, RANDOM y BDT con el modo de prueba VRT
 * Implementar Worker para pruebas E2E, RANDOM y BDT
 * Integración de Worker E2E,RANDOM y BDT a la herramienta TesterXP
 * Implementar el modo de pruebas VRT para cada tipo de pruebas
