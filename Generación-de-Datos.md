@@ -8,11 +8,14 @@ Inicialmente se penso en implementar Faker pero finalmente para la generación d
 ## User
 ![Screenshot from 2020-05-01 17-17-58](https://user-images.githubusercontent.com/60331068/80845736-c18dac80-8bcf-11ea-8247-361cbd92fbda.png)
 
-Project
+## Project
 ![Screenshot from 2020-05-01 17-19-11](https://user-images.githubusercontent.com/60331068/80845778-e5e98900-8bcf-11ea-8fe9-5442f6a97447.png)
 
-Issue
+## Issue
 ![Screenshot from 2020-05-01 17-20-02](https://user-images.githubusercontent.com/60331068/80845810-044f8480-8bd0-11ea-8561-083a2ab3e7a5.png)
+
+## Ejemplo datos Generados
+![Screenshot from 2020-05-01 17-31-27](https://user-images.githubusercontent.com/60331068/80846378-9dcb6600-8bd1-11ea-87e8-91bc971debbc.png)
 
 ### Implementación
 
