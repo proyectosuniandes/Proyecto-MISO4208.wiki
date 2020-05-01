@@ -39,4 +39,5 @@
 * [Diseño Herramienta TesterXP](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Dise%C3%B1o-de-la---Herramienta-TesterXP)
 * [VRT](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/VRT)
 * [Generación de Datos](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Generaci%C3%B3n-de-Datos)
+* [Reporter](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Reporter)
 ***
