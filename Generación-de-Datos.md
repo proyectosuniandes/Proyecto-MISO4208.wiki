@@ -46,11 +46,6 @@ function getValue(value) {
 cy.get('.login-container').find('input[name="password"]').click().type(getValue("random:password"))
 ```
 
-# Calendula
-
-Se crea un esquema en Mockaroo y su Respectiva API para la generación de datos de registro en Calendula
-
-## Registro
 
 
 
