@@ -1,6 +1,6 @@
 # Mantisbt
 
-Inicialmente se penso en implementar Faker pero finalmente para la generación de datos se uso Mockaroo, se generaron 1000 registros para 4 esquemas y los tipos de datos mostrados a continuación:
+Para la generación de datos se uso Mockaroo, se generaron 1000 registros para 4 esquemas y los tipos de datos mostrados a continuación:
 
 ## Login
 ![Screenshot from 2020-05-01 16-59-32](https://user-images.githubusercontent.com/60331068/80845674-97d48580-8bcf-11ea-901c-f2ada06ac23b.png)
