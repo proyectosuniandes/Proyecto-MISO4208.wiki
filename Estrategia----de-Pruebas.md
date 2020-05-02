@@ -16,7 +16,7 @@ Para el Sprint 4 se espera la tercera versión de la herramienta TesterXP, con l
 * Implementar el modo de pruebas VRT para cada tipo de pruebas
 * Implementar reportes consolidados de las pruebas ejecutadas en los workers (Componente Reporter)
 * Implementar la generación automática de datos en las pruebas ejecutadas por los workers
-* Reportar defectos de las AUT en el Mantis del grupo (http://34.205.41.186/mantis/login_page.php) ( Usuario: administrator - Clave: mantisbtprueba)
+* Reportar defectos de las AUT en el Mantis del grupo (http://3.231.223.184/mantis/login_page.php) ( Usuario: administrator - Clave: mantisbtprueba)
 
 
 ## Niveles y tipos de prueba
