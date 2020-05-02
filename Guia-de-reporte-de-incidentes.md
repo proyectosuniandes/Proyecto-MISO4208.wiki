@@ -22,7 +22,7 @@ Para el reporte de incidentes se siguen los siguientes pasos:
 ** Alta: Son los errores con el core del negocio. 
 ** Urgente o Inmediata: Son los errores stoper, que no dejan continuar con la prueba de la funcionalidad.
 
-## PLATAFORMA: SE DESCRIBE EN QUE NAVEGADOR SE PRESENTO LA INCIDENCIA.
+## PLATAFORMA: SE DESCRIBE EN QUE NAVEGADOR O DISPOSITIVO SE PRESENTO LA INCIDENCIA.
 
 * SO: Es el sistema operativo del servidor donde está instalada la aplicación el cual puede ser pruebas, desarrollo o producción.
 * Seleccionar la versión del producto: Versión actual de la aplicación que está presentando el defecto.
