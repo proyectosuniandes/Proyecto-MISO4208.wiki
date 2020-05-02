@@ -40,4 +40,5 @@
 * [VRT](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/VRT)
 * [Generación de Datos](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Generaci%C3%B3n-de-Datos)
 * [Reporter](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Reporter)
+* [Guía de Reporte de Incidentes](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Guia-de-reporte-de-incidentes)
 ***
