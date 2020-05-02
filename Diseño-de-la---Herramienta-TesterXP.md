@@ -36,14 +36,20 @@ El uso de colas se plantea para el manejo de peticiones de tal manera que todas 
 ### Mensaje
 ```json
 {
-   "id_estrategia":1,
-   "id_ejecucion":4,
-   "id_prueba":4,
-   "id_app":3,
-   "ruta_app":"https://miso-4208-grupo3.s3.us-east-2.amazonaws.com/app/loop-1.7.11.apk",
-   "tipo_prueba":"BDT",
-   "parametro":null,
-   "ruta_script":null
+  "id_estrategia": 3,
+  "id_ejecucion": 3,
+  "id_prueba": 3,
+  "id_app": 1,
+  "ruta_app": "http://54.211.150.233",
+  "tipo_prueba": "E2E",
+  "parametro": null,
+  "ruta_script": "https://miso-4208-grupo3.s3.us-east-2.amazonaws.com/script/3",
+  "vrt": true,
+  "ruta_app_vrt": "http://3.208.88.204",
+  "dispositivos": null,
+  "navegadores": [
+    { "tipo": "electron", "version": "8.2.0" }
+  ]
 }
 ```
 * ### TesterXP-Worker
