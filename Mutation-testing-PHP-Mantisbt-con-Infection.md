@@ -13,11 +13,13 @@ En pocas palabras,
 
 Dado que se tiene una clase Form con un método hasErrors(),
 
+```php
 // Form.php
 public function hasErrors(): bool
 {
     return count($this->errors) > 0;
 }
+```
 Infection will create the following mutants:
 
 Conditional boundary mutator:
