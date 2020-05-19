@@ -10,3 +10,34 @@ En pocas palabras,
 * para cada mutante (código modificado con un cambio) ejecuta las pruebas que cubren la línea cambiada
 * analiza si las pruebas comienzan a fallar
 * recoge los resultados de mutantes muertos, escapados, errores y tiempos de espera
+
+Dado que se tiene una clase Form con un método hasErrors(),
+
+// Form.php
+public function hasErrors(): bool
+{
+    return count($this->errors) > 0;
+}
+Infection will create the following mutants:
+
+Conditional boundary mutator:
+
+public function hasErrors(): bool
+{
+-    return count($this->errors) > 0;
++    return count($this->errors) >= 0;
+}
+Conditional negotiation mutator:
+
+public function hasErrors(): bool
+{
+-    return count($this->errors) > 0;
++    return count($this->errors) < 0;
+}
+Integer 0-1, 1-0 mutator:
+
+public function hasErrors(): bool
+{
+-    return count($this->errors) > 0;
++    return count($this->errors) > 1;
+}
