@@ -1,4 +1,6 @@
-# ¿Qué es Infection?
+Se intento implementar mutantes para Mantisbt ya que está desarrollado en PHP con una herramienta llamada infection(https://infection.github.io/), se realizo la investigación pero no fue posible debido a que esta herramienta solo es compatible con frameworks de pruebas ya establecidos y no soporta cypress o cucumber que son los que veníamos trabajando. A continuacion describimos infection y como funciona.
+
+## ¿Qué es Infection?
 Infection es un framework de mutation testing para PHP basado en mutaciones AST (Abstract Syntax Tree). Funciona como una herramienta CLI y se puede ejecutar desde la raíz de su proyecto.
 
 Infection actualmente soporta frameworks de pruebas PHPUnit, PhpSpec y Codeception, requiere tener instalado PHP 7.1+ y Xdebug/phpdbg/pcov.
