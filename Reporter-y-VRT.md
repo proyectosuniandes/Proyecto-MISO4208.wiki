@@ -19,3 +19,15 @@ El reporter es un servicio que se ejecuta cada minuto, el cual en cada ejecució
 ![](https://raw.githubusercontent.com/proyectosuniandes/Proyecto-MISO4208/master/Imagenes/sprint4/reporter04.PNG)
 
 ![](https://raw.githubusercontent.com/proyectosuniandes/Proyecto-MISO4208/master/Imagenes/sprint4/reporter03.PNG)
+
+# VRT
+
+Al crear una estrategia y si sus pruebas tiene el modo VRT, cada worker sea E2E, Random o BDT se encarga de ejecutar la prueba contra la version de app correspondiente y el tipo de navegador si aplica dentro de la matriz de navegadores.
+
+Al finalizar la ejecución cada worker almacena en S3 en una carpeta VRT los screenshots contenidos en el script de prueba para que finalmente el Reporter genere la diferencia y consolide la prueba.
+
+![](https://raw.githubusercontent.com/proyectosuniandes/Proyecto-MISO4208/master/Imagenes/sprintFinal/VRT01.PNG)
+
+![](https://user-images.githubusercontent.com/60331068/80846602-61e4d080-8bd2-11ea-9ad3-47f703e2b808.png)
+
+![](https://raw.githubusercontent.com/proyectosuniandes/Proyecto-MISO4208/master/Imagenes/sprintFinal/reporter03.PNG)
