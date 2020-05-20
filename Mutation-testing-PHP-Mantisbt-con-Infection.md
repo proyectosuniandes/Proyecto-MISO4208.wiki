@@ -20,26 +20,29 @@ public function hasErrors(): bool
     return count($this->errors) > 0;
 }
 ```
-Infection will create the following mutants:
+Infection creará los siguientes mutantes:
 
 Conditional boundary mutator:
-
+```php
 public function hasErrors(): bool
 {
 -    return count($this->errors) > 0;
 +    return count($this->errors) >= 0;
 }
+```
 Conditional negotiation mutator:
-
+```php
 public function hasErrors(): bool
 {
 -    return count($this->errors) > 0;
 +    return count($this->errors) < 0;
 }
+```
 Integer 0-1, 1-0 mutator:
-
+```php
 public function hasErrors(): bool
 {
 -    return count($this->errors) > 0;
 +    return count($this->errors) > 1;
 }
+```
