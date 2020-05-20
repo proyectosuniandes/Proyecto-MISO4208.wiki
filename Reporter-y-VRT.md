@@ -24,7 +24,7 @@ El reporter es un servicio que se ejecuta cada minuto, el cual en cada ejecució
 
 Al crear una estrategia y si sus pruebas tiene el modo VRT, cada worker sea E2E, Random o BDT se encarga de ejecutar la prueba contra la version de app correspondiente y el tipo de navegador si aplica dentro de la matriz de navegadores.
 
-Al finalizar la ejecución cada worker almacena en S3 en una carpeta VRT los screenshots contenidos en el script de prueba para que finalmente el Reporter genere la diferencia y consolide la prueba.
+Al finalizar la ejecución cada worker almacena en S3 en una carpeta VRT los screenshots contenidos en el script de prueba para que finalmente el Reporter genere la diferencia y consolide la prueba. Los resultados de la comparación hecha con ResembleJS se adjuntará en el reporte final de la estrategia, donde se mostrara la imagen con prefijo uno, versus la imagen con prefijo dos y la imagen resultado resaltando en color violeta las diferencias de ambas imágenes.  
 
 ![](https://raw.githubusercontent.com/proyectosuniandes/Proyecto-MISO4208/master/Imagenes/sprintFinal/VRT01.PNG)
 
