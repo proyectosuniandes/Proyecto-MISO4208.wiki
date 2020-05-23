@@ -12,8 +12,9 @@ Para el Sprint 4 se espera la tercera versión de la herramienta TesterXP, con l
 
 * Implementar interfaz gráfica para el lanzamiento de pruebas E2E, RANDOM y BDT con el modo de prueba VRT
 * Implementar Worker para pruebas E2E, RANDOM, VRT y BDT
-* Integración de Worker E2E,RANDOM, VRT y BDT a la herramienta TesterXP
+* Integración de Worker E2E,RANDOM, VRT, MUTANTES y BDT a la herramienta TesterXP
 * Implementar el modo de pruebas VRT para cada tipo de pruebas
+* Implementar el modo de pruebas Mutaciones para cada aplicaciones móviles
 * Implementar reportes consolidados de las pruebas ejecutadas en los workers (Componente Reporter)
 * Implementar la generación automática de datos en las pruebas ejecutadas por los workers
 * Reportar defectos de las AUT en el Mantis del grupo (http://3.231.223.184/mantis/login_page.php) ( Usuario: administrator - Clave: mantisbtprueba)
@@ -39,7 +40,7 @@ Para el Sprint 4 se espera la tercera versión de la herramienta TesterXP, con l
 | BDT            |     Cucumber      |   X    |           |                    |
 | BDT            |   Calabash        |        |    X      |          X         |
 | VRT            |   Resemble JS     |   X    |    X      |          X         |
-
+| MUTATION            |   MutAPK     |       |    X      |          X         |
 
 
 **Matriz Dispositivos Móviles**
