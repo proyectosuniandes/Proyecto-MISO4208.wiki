@@ -5,6 +5,11 @@ El worker mutation ejecuta los scripts necesarios para lanzar el comado java que
 
 `java -jar MutAPK-0.0.1.jar /  mutants/ extra/ . true `
 
+La aplicación lista los mutantes creados 
 
+![Listado Mutantes](https://github.com/proyectosuniandes/Proyecto-MISO4208/blob/master/Imagenes/sprintFinal/listado-mutantes.png)
 `
+La creación de los mutantes cuenta con una vista donde seleccionamos que APK debe servir como base:
+
+
 
