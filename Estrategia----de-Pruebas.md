@@ -1,6 +1,6 @@
 ## Introducción
 
-Para el Sprint 5 (Sprint Final) se espera la cuarta versión de la herramienta TesterXP, con la implementación de los workers para los tipos de pruebas : E2E, Random y BDT, así como la programación de la interfaz gráfica para la configuración de las mismas, ademas de la implementación del modo de prueba VRT para cada uno de los workers.
+Para el Sprint 5 (Sprint Final) se espera la cuarta versión de la herramienta TesterXP, con la implementación de los workers para los tipos de pruebas : E2E, Random y BDT, así como la programación de la interfaz gráfica para la configuración de las mismas, ademas de la implementación del modo de prueba VRT para cada uno de los workers, como la introducción de mutantes para aplicaciones móviles.
 
 ## Objetivos
 
@@ -14,7 +14,7 @@ Para el Sprint 5 (Sprint Final) se espera la cuarta versión de la herramienta T
 * Implementar Worker para pruebas E2E, RANDOM, VRT, MUTANTES y BDT
 * Integración de Worker E2E,RANDOM, VRT, MUTANTES y BDT a la herramienta TesterXP
 * Implementar el modo de pruebas VRT para cada tipo de pruebas
-* Implementar la incorporación de Mutaciones para cada aplicació móvil
+* Implementar la incorporación de Mutaciones para cada aplicación móvil
 * Implementar reportes consolidados de las pruebas ejecutadas en los workers (Componente Reporter)
 * Implementar la generación automática de datos en las pruebas ejecutadas por los workers
 * Reportar defectos de las AUT en el Mantis del grupo (http://3.231.223.184/mantis/login_page.php) ( Usuario: administrator - Clave: mantisbtprueba)
