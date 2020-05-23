@@ -17,7 +17,7 @@ Para el Sprint 5 (Sprint Final) se espera la cuarta versión de la herramienta T
 * Implementar la incorporación de Mutaciones para cada aplicación móvil
 * Implementar reportes consolidados de las pruebas ejecutadas en los workers (Componente Reporter)
 * Implementar la generación automática de datos en las pruebas ejecutadas por los workers
-* Reportar defectos de las AUT en el Mantis del grupo (http://3.231.223.184/mantis/login_page.php) ( Usuario: administrator - Clave: mantisbtprueba)
+* Reportar defectos de las AUT en el Mantis del grupo (http://18.215.117.43/mantis/login_page.php) ( Usuario: administrator - Clave: mantisbtprueba)
 
 
 ## Niveles y tipos de prueba
