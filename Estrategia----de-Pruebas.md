@@ -10,11 +10,11 @@ Para el Sprint 5 (Sprint Final) se espera la cuarta versión de la herramienta T
     * Calendula - Móvil
     * Loop Habit Tracker - Móvil
 
-* Implementar interfaz gráfica para el lanzamiento de pruebas E2E, RANDOM y BDT con el modo de prueba VRT
-* Implementar Worker para pruebas E2E, RANDOM, VRT y BDT
+* Implementar interfaz gráfica para el lanzamiento de pruebas E2E, RANDOM y BDT con el modo de prueba VRT y generación de Mutantes
+* Implementar Worker para pruebas E2E, RANDOM, VRT, MUTANTES y BDT
 * Integración de Worker E2E,RANDOM, VRT, MUTANTES y BDT a la herramienta TesterXP
 * Implementar el modo de pruebas VRT para cada tipo de pruebas
-* Implementar el modo de pruebas Mutaciones para cada aplicaciones móviles
+* Implementar la incorporación de Mutaciones para cada aplicació móvil
 * Implementar reportes consolidados de las pruebas ejecutadas en los workers (Componente Reporter)
 * Implementar la generación automática de datos en las pruebas ejecutadas por los workers
 * Reportar defectos de las AUT en el Mantis del grupo (http://3.231.223.184/mantis/login_page.php) ( Usuario: administrator - Clave: mantisbtprueba)
