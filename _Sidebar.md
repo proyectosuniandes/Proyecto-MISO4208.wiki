@@ -52,5 +52,8 @@
 * [Mutante PHP](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Mutation-testing-PHP-Mantisbt-con-Infection)
 * [Mutante Móviles - MutAPK](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Mutantes-MutAPK)
 
+***
+# Técnica de Testing
 
+* [Metamorphic Testing/Property-Based Testing](https://github.com/proyectosuniandes/Proyecto-MISO4208/wiki/Metamorphic-Testing-Property-Based-Testing)
 
