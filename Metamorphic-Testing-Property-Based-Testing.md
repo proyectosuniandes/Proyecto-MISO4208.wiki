@@ -1,12 +1,33 @@
 # Metamorphic Testing
 
-La prueba metamórfica (MT) es una técnica para generar casos de prueba de seguimiento basados ​​en casos de prueba existentes que no han revelado ninguna falla. La MT debe aplicarse junto con otras estrategias de selección de casos de prueba que generan el conjunto inicial de casos de prueba. 
+Pruebas Metamórficas (MT) están basadas en la noción de MR. Las MR se definen como “propiedades esperadas o existentes sobre una serie de entradas diferentes y sus correspondientes resultados para evaluaciones múltiples de una función objetivo”.
 
-Consideremos un programa p que implementa la función f en el dominio D. Sea S la estrategia de selección de casos de prueba adoptada por el tester, como las pruebas de flujo de datos o la cobertura de sucursales. Según S, se puede generar un conjunto de pruebas T = {t1, t2, ..., tn} ⊂ D, donde n ≥ 1. 
+Cuando la implementación es correcta, es de esperar que las entradas y salidas del programa cumplan algunas propiedades necesarias que son relevantes para los algoritmos subyacentes. Estas propiedades son conocidas tradicionalmente como asertos. En este sentido, una MR es un tipo de aserto que se expresa en función de los valores de un caso de prueba (es decir, una entrada de un programa y la salida esperada).
 
-Ejecutar el programa en T produce las salidas p (t1), p (t2), ..., p (tn). Cuando hay un oráculo, los resultados de estas pruebas se pueden verificar con f (t1), f (t2), ..., f (tn); de lo contrario, el probador aún puede tener alguna forma de identificar algunos resultados que obviamente son incorrectos. Por ejemplo, una ejecución que dura demasiado puede considerarse un error; cuando una función trigonométrica que calcula cosx devuelve un valor mayor que 1, también se puede encontrar una falla de inmediato. Cuando se detecta una falla, las pruebas pueden detenerse y el programa será depurado; de lo contrario, T es un conjunto de casos de prueba exitosos. En el último caso, se puede aplicar MT para generar automáticamente casos de prueba de seguimiento T ′ = {t′1, t′2, ..., t′n} ⊂ D en función del conjunto de pruebas exitoso inicial T, de modo que El programa puede verificarse aún más contra algunas propiedades necesarias. La MT es útil porque la gran mayoría de los casos de prueba son exitosos, aunque no han revelado ninguna falla, estos casos de prueba llevan información útil ignorada en las pruebas convencionales.
+Pero, además, una MR debe proveer una forma de generar nuevos casos de prueba a partir de los suministrados inicialmente. Para ilustrar esto, consideremos un programa de ordenación, ordena, que ordena una lista de enteros dada como entrada, resultando una lista con los mismos valores pero ordenados ascendentemente.
 
-MT genera casos de prueba de seguimiento haciendo referencia a "relaciones metamórficas" (MR). Para el programa p, un MR es una propiedad de su función objetivo f. El carácter único de MR es que involucra múltiples ejecuciones. Por ejemplo, si f (x) = e x, entonces la propiedad e a × e − a = 1 es un MR típico. Por lo tanto, para un caso de prueba exitoso, digamos ti = 0.3, la prueba metamórfica genera su caso de prueba de seguimiento t ′ i = −0.3 y luego ejecuta el programa nuevamente en t ′ i. Finalmente, la relación de las dos salidas se verifica contra la relación esperada p (0.3) ∗ p (−0.3) = 1. 1 Si esta identidad no se cumple, entonces se detecta una falla de inmediato. Sin embargo, como todos los demás métodos de prueba, las condiciones verificadas por MT son necesarias, pero pueden no ser suficientes para la corrección del programa.
+Por ejemplo, cuando tenemos como entrada la lista l 1 = h4, 7, 2i, el resultado esperado de ordena(l 1 ) es h2, 4, 7i. Por tanto, si utilizamos una función, perm, que permuta elementos de una lista dada para generar un caso de prueba nuevo en la entrada, podemos asegurar que su resultado tiene que ser el mismo (en este caso, la condición sobre la salida es la función igualdad). 
 
-Debido a que MT verifica las relaciones entre varias ejecuciones en lugar de la exactitud de los resultados individuales, MT no necesita un oráculo y puede automatizarse completamente. Esta metodología también se ha aplicado a pruebas basadas en fallas sin oráculos. También se han realizado más estudios en, donde se construye un marco experimental de MT.
+Siguiendo con el mismo ejemplo, sea l 2 = perm(l 1 , h(1, 2)i) = h7, 4, 2i (sólo hay un intercambio entre el primer y el segundo elemento), el resultado esperado de ordena(l 2 ) tiene que ser el mismo que el de ordena(l 1 ). Esto es, ordena(l 1 ) = ordena(l 2 ). Por tanto, podemos formalizar esta propiedad, MR 1 , de la siguiente
+forma:
 
+MR 1 ≡ (∃x l 2 = perm(l 1 , x)) → ordena(l 2 ) = ordena(l 1 )
+
+donde l 1 es la entrada original y l 2 será el caso de prueba siguiente (la permutación x-ésima de l 1 ). Es preciso tener en cuenta que perm es la función de generación de casos de prueba asociada a MR 1 , que recibe una lista de entrada (el caso de prueba inicial) y una permutación (una lista de pares de índices), y produce una nueva lista (el caso de prueba siguiente). Si la propiedad metamórfica no se cumple entonces el programa contiene un error.
+
+La generación de casos de prueba puede ser automatizada con técnicas tradicionales. Volviendo al ejemplo de la sección anterior, si reemplazamos el segundo parámetro de perm por una permutación aleatoria obtendríamos la prueba aleatoria tradicional para este ejemplo. Naturalmente, una sola MR es, en general, insuficiente. En el ejemplo de la sección anterior, podríamos no detectar ciertos fallos con MR 1 , ya que la corrección para la ordenación implica el uso de la permutación (la lista resultante tiene que ser una permutación de la original) y
+una restricción de orden (tiene que estar ordenada).
+
+Ası́, MT es una técnica de prueba que comienza con un conjunto de casos de prueba previo (que será producido con alguna estrategia de generación) y un conjunto de MR. Tras la ejecución del programa, obtenemos que algunos casos de prueba detectan errores y otros no. Los primeros, hacen que el programa sea revisado y el error corregido y, los segundos, llamados casos de prueba exitosos, serán seleccionados como entrada a la arquitectura que vamos a utilizar. Entonces, el conjunto de MR se utiliza para generar los casos de prueba siguientes
+a partir de este conjunto exitoso. Estos casos de prueba siguientes formarán el conjunto de casos de prueba (inicial) de la siguiente iteración y el proceso se repetirá.
+
+Por tanto, una vez generado un conjunto de casos de prueba previo (con una estrategia de generación) para aplicar con éxito MT hay que llevar a cabo los siguientes pasos, según se observa en la figura 1:
+
+1. Escoger los casos de prueba que no resulten erróneos (casos de prueba exitosos). Estos conforman el conjunto de casos de prueba inicial.
+2. Seleccionar adecuadamente las MR teniendo en cuenta el problema a resolver y la estructura del algoritmo empleado en el programa.
+3. Generar el conjunto de casos de prueba siguientes aplicando las MR al conjunto de casos de prueba inicial.
+4. Ejecutar el programa con los casos de prueba inicial y siguiente.
+5. Comparar los resultados.
+6. Mejorar el programa corrigiendo los erorres detectados, seleccionar nuevos casos de prueba y/o nuevas MR mejoradas para la siguiente iteración.
+
+Castro Cabrera, M.C., Camacho Magriñán, A.; Medina Bulo, I.; Palomo Duarte, M.: Una arquitectura basada en pruebas metamórficas para composiciones de servicios WS-BPEL. Escuela Superior de Ingeniería, Universidad de Cádiz, C/Chile 1, 11002 Cádiz, España
