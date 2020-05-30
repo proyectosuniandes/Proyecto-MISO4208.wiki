@@ -6,14 +6,14 @@ Cuando la implementación es correcta, es de esperar que las entradas y salidas 
 
 Pero, además, una MR debe proveer una forma de generar nuevos casos de prueba a partir de los suministrados inicialmente. Para ilustrar esto, consideremos un programa de ordenación, ordena, que ordena una lista de enteros dada como entrada, resultando una lista con los mismos valores pero ordenados ascendentemente.
 
-Por ejemplo, cuando tenemos como entrada la lista l 1 = h4, 7, 2i, el resultado esperado de ordena(l 1 ) es h2, 4, 7i. Por tanto, si utilizamos una función, perm, que permuta elementos de una lista dada para generar un caso de prueba nuevo en la entrada, podemos asegurar que su resultado tiene que ser el mismo (en este caso, la condición sobre la salida es la función igualdad). 
+Por ejemplo, cuando tenemos como entrada la lista `_l_1 = _h_4, 7, 2_i_`, el resultado esperado de ordena(_l_1)es _h_2, 4, 7_i_. Por tanto, si utilizamos una función, perm, que permuta elementos de una lista dada para generar un caso de prueba nuevo en la entrada, podemos asegurar que su resultado tiene que ser el mismo (en este caso, la condición sobre la salida es la función igualdad). 
 
-Siguiendo con el mismo ejemplo, sea l 2 = perm(l 1 , h(1, 2)i) = h7, 4, 2i (sólo hay un intercambio entre el primer y el segundo elemento), el resultado esperado de ordena(l 2 ) tiene que ser el mismo que el de ordena(l 1 ). Esto es, ordena(l 1 ) = ordena(l 2 ). Por tanto, podemos formalizar esta propiedad, MR 1 , de la siguiente
+Siguiendo con el mismo ejemplo, sea l2 = perm(l1 , h(1, 2)i) = h7, 4, 2i (sólo hay un intercambio entre el primer y el segundo elemento), el resultado esperado de ordena(l2 ) tiene que ser el mismo que el de ordena(l1 ). Esto es, ordena(l1) = ordena(l2). Por tanto, podemos formalizar esta propiedad, MR 1 , de la siguiente
 forma:
 
-MR 1 ≡ (∃x l 2 = perm(l 1 , x)) → ordena(l 2 ) = ordena(l 1 )
+MR 1 ≡ (∃x l2 = perm(l1 , x)) → ordena(l2) = ordena(l1)
 
-donde l 1 es la entrada original y l 2 será el caso de prueba siguiente (la permutación x-ésima de l 1 ). Es preciso tener en cuenta que perm es la función de generación de casos de prueba asociada a MR 1 , que recibe una lista de entrada (el caso de prueba inicial) y una permutación (una lista de pares de índices), y produce una nueva lista (el caso de prueba siguiente). Si la propiedad metamórfica no se cumple entonces el programa contiene un error.
+donde l1 es la entrada original y l2 será el caso de prueba siguiente (la permutación x-ésima de l1). Es preciso tener en cuenta que perm es la función de generación de casos de prueba asociada a MR 1 , que recibe una lista de entrada (el caso de prueba inicial) y una permutación (una lista de pares de índices), y produce una nueva lista (el caso de prueba siguiente). Si la propiedad metamórfica no se cumple entonces el programa contiene un error.
 
 La generación de casos de prueba puede ser automatizada con técnicas tradicionales. Volviendo al ejemplo de la sección anterior, si reemplazamos el segundo parámetro de perm por una permutación aleatoria obtendríamos la prueba aleatoria tradicional para este ejemplo. Naturalmente, una sola MR es, en general, insuficiente. En el ejemplo de la sección anterior, podríamos no detectar ciertos fallos con MR 1 , ya que la corrección para la ordenación implica el uso de la permutación (la lista resultante tiene que ser una permutación de la original) y
 una restricción de orden (tiene que estar ordenada).
